@@ -1,0 +1,115 @@
+{% extends "base.html" %}
+{% block title %}{{ p.full_name }} — Market Agent{% endblock %}
+
+{% macro spec(label, value) %}
+  {% if value %}<div class="spec"><dt>{{ label }}</dt><dd>{{ value }}</dd></div>{% endif %}
+{% endmacro %}
+
+{% block content %}
+<a class="back" href="/">&larr; Back to catalog</a>
+
+<div class="detail-head">
+  <h1>{{ p.full_name }}</h1>
+  <div class="badges">
+    {% if p.x3d %}<span class="tag x3d">3D V-Cache</span>{% endif %}
+    {% if p.unlocked %}<span class="tag">Unlocked</span>{% endif %}
+    {% if p.boxed_cooler %}<span class="tag">Boxed cooler</span>{% endif %}
+    {% if p.discontinued %}<span class="tag eol">Discontinued</span>{% endif %}
+  </div>
+  <p class="subtitle">
+    {{ p.manufacturer_name }} · {{ p.series or '—' }} · {{ p.codename or '—' }}
+    {% if p.launch_date %}· launched {{ p.launch_date }}{% endif %}
+  </p>
+</div>
+
+{% if not p.spec_verified %}
+<div class="notice small">
+  Specifications are seeded from general knowledge and have not yet been checked
+  against Intel ARK / amd.com. Treat exact clocks and cache figures as provisional.
+</div>
+{% endif %}
+
+<section class="panel">
+  <h2>Price</h2>
+  {% if offers %}
+  <table class="offers">
+    <thead><tr><th>Retailer</th><th>Condition</th><th>Availability</th><th class="num">Price</th><th>Checked</th></tr></thead>
+    <tbody>
+      {% for o in offers %}
+      <tr>
+        <td><a href="{{ o.url }}" rel="noopener" target="_blank">{{ o.retailer_name }}</a></td>
+        <td>{{ o.condition }}</td>
+        <td>{{ o.availability or 'unknown' }}</td>
+        <td class="num price">{{ o.price_cents | czk }}</td>
+        <td>{{ o.scraped_at }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <p class="empty-panel">
+    No offers recorded. Price scraping is not enabled yet — this panel and the
+    history below populate automatically once retailer adapters run.
+  </p>
+  {% endif %}
+
+  {% if history %}
+  <h3>History (last 180 days, daily low)</h3>
+  <table class="offers">
+    <thead><tr><th>Day</th><th class="num">Cheapest</th></tr></thead>
+    <tbody>
+      {% for h in history %}
+      <tr><td>{{ h.day }}</td><td class="num price">{{ h.price_cents | czk }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% endif %}
+</section>
+
+<section class="panel">
+  <h2>Specifications</h2>
+  <dl class="specs">
+    {{ spec('Socket', p.socket) }}
+    {{ spec('Architecture', p.architecture) }}
+    {{ spec('Codename', p.codename) }}
+    {{ spec('Process', p.process_node) }}
+    {{ spec('Cores', format_cores(p)) }}
+    {{ spec('Total cores', p.cores) }}
+    {{ spec('Threads', p.threads) }}
+    {{ spec('Base clock', p.base_clock_mhz | mhz if p.base_clock_mhz else None) }}
+    {{ spec('Boost clock', p.boost_clock_mhz | mhz if p.boost_clock_mhz else None) }}
+    {{ spec('L2 cache', (p.l2_cache_kb ~ ' KB') if p.l2_cache_kb else None) }}
+    {{ spec('L3 cache', (p.l3_cache_mb ~ ' MB') if p.l3_cache_mb else None) }}
+    {{ spec('TDP / base power', (p.tdp_w ~ ' W') if p.tdp_w else None) }}
+    {{ spec('Max turbo power', (p.max_turbo_power_w ~ ' W') if p.max_turbo_power_w else None) }}
+    {{ spec('Integrated graphics', p.igpu_model or ('None' if not p.has_igpu else None)) }}
+    {{ spec('Memory', p.memory_type) }}
+    {{ spec('Memory channels', p.memory_channels) }}
+    {{ spec('Max memory speed', (p.max_memory_mhz ~ ' MT/s') if p.max_memory_mhz else None) }}
+    {{ spec('PCIe', ('Gen ' ~ p.pcie_version) if p.pcie_version else None) }}
+    {{ spec('PCIe lanes', p.pcie_lanes) }}
+    {{ spec('Launch MSRP', p.msrp_usd_cents | usd if p.msrp_usd_cents else None) }}
+  </dl>
+</section>
+
+<section class="panel">
+  <h2>Matching data</h2>
+  <p class="hint">Used to link scraped retailer listings back to this product.</p>
+
+  <h3>Aliases <span class="count">{{ aliases|length }}</span></h3>
+  <ul class="chips">
+    {% for a in aliases %}<li class="chip" title="source: {{ a.source }}">{{ a.alias }}</li>{% endfor %}
+  </ul>
+
+  <h3>Identifiers <span class="count">{{ identifiers|length }}</span></h3>
+  {% if identifiers %}
+  <ul class="chips">
+    {% for i in identifiers %}<li class="chip">{{ i.id_type }}: {{ i.value }}</li>{% endfor %}
+  </ul>
+  {% else %}
+  <p class="empty-panel">No EAN/MPN codes recorded yet. These are typically captured during the first scrape.</p>
+  {% endif %}
+</section>
+
+<p class="api-link"><a href="/api/products/{{ p.slug }}">View as JSON &rarr;</a></p>
+{% endblock %}

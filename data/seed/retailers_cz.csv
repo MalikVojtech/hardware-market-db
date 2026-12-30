@@ -1,0 +1,7 @@
+slug,name,base_url,country_code,currency,prices_include_vat,active,rate_limit_rps,notes
+alza,Alza.cz,https://www.alza.cz,CZ,CZK,1,0,0.5,Largest CZ e-tailer. Has a public product API used by its own frontend.
+czc,CZC.cz,https://www.czc.cz,CZ,CZK,1,0,0.5,Major CZ component retailer. Straightforward server-rendered category pages.
+mironet,Mironet.cz,https://www.mironet.cz,CZ,CZK,1,0,0.5,CZ retailer with own-brand builds. Simple HTML.
+tsbohemia,TS Bohemia,https://www.tsbohemia.cz,CZ,CZK,1,0,0.5,CZ retailer with strong component coverage.
+heureka,Heureka.cz,https://www.heureka.cz,CZ,CZK,1,0,0.3,Price comparison aggregator - gives many shops per product in one fetch. Rate limit conservatively.
+bazos,Bazos.cz,https://pc.bazos.cz,CZ,CZK,1,0,0.2,Classifieds - used market only. Listings are free text so matching needs the alias table.

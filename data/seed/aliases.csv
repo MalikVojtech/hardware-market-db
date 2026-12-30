@@ -1,0 +1,64 @@
+# Manually curated aliases, on top of the ones seed_db.py generates automatically.
+# The generator already produces, for every CPU:
+#   - the bare model            "Ryzen 5 5600X"    / "Core i5-13600K"
+#   - manufacturer + model      "AMD Ryzen 5 5600X"
+#   - the model with no spaces  "ryzen55600x"      / "corei5-13600k"
+#   - the bare part number      "5600X"            / "13600K" / "i5-13600K"
+#   - AMD tier shorthand        "R5 5600X"         (Ryzen parts only)
+#
+# Add rows here only for name variants those rules miss - retailer quirks,
+# Czech-language forms, OEM/tray naming, common misspellings.
+product_slug,alias,source
+amd-ryzen-7-5800x3d,Ryzen 7 5800X 3D,manual
+amd-ryzen-7-5700x3d,Ryzen 7 5700X 3D,manual
+amd-ryzen-7-7800x3d,Ryzen 7 7800X 3D,manual
+amd-ryzen-7-9800x3d,Ryzen 7 9800X 3D,manual
+amd-ryzen-5-1600-af,Ryzen 5 1600 12nm,manual
+amd-ryzen-5-1600-af,Ryzen 5 1600AF,manual
+intel-core-ultra-9-285k,Ultra 9 285K,manual
+intel-core-ultra-7-265k,Ultra 7 265K,manual
+intel-core-ultra-7-265kf,Ultra 7 265KF,manual
+intel-core-ultra-5-245k,Ultra 5 245K,manual
+intel-core-ultra-5-245kf,Ultra 5 245KF,manual
+intel-core-ultra-5-225,Ultra 5 225,manual
+intel-core-ultra-5-225f,Ultra 5 225F,manual
+intel-core-ultra-5-235,Ultra 5 235,manual
+intel-core-ultra-7-265,Ultra 7 265,manual
+intel-core-ultra-7-265f,Ultra 7 265F,manual
+#
+# GPUs sold in several VRAM capacities carry the capacity in the model name, so
+# the generator never produces the bare form. Where one capacity clearly
+# dominates the market, the bare name is pointed at it here - a listing that
+# just says "RX 580" is an 8GB card far more often than not. Genuinely
+# ambiguous pairs (RTX 4060 Ti, RTX 5060 Ti, RX 9060 XT, Arc A770) are left
+# out on purpose: retailers always state the capacity for those.
+nvidia-geforce-gtx-960,GeForce GTX 960,manual
+nvidia-geforce-gtx-960,GTX 960,manual
+nvidia-geforce-gtx-1050,GeForce GTX 1050,manual
+nvidia-geforce-gtx-1050,GTX 1050,manual
+nvidia-geforce-gtx-1060-6gb,GeForce GTX 1060,manual
+nvidia-geforce-gtx-1060-6gb,GTX 1060,manual
+nvidia-geforce-rtx-2060,GeForce RTX 2060,manual
+nvidia-geforce-rtx-2060,RTX 2060,manual
+nvidia-geforce-rtx-3050,GeForce RTX 3050,manual
+nvidia-geforce-rtx-3050,RTX 3050,manual
+nvidia-geforce-rtx-3060,GeForce RTX 3060,manual
+nvidia-geforce-rtx-3060,RTX 3060,manual
+nvidia-geforce-rtx-3080,GeForce RTX 3080,manual
+nvidia-geforce-rtx-3080,RTX 3080,manual
+amd-radeon-rx-460,Radeon RX 460,manual
+amd-radeon-rx-460,RX 460,manual
+amd-radeon-rx-470,Radeon RX 470,manual
+amd-radeon-rx-470,RX 470,manual
+amd-radeon-rx-480,Radeon RX 480,manual
+amd-radeon-rx-480,RX 480,manual
+amd-radeon-rx-550,Radeon RX 550,manual
+amd-radeon-rx-550,RX 550,manual
+amd-radeon-rx-560,Radeon RX 560,manual
+amd-radeon-rx-560,RX 560,manual
+amd-radeon-rx-570,Radeon RX 570,manual
+amd-radeon-rx-570,RX 570,manual
+amd-radeon-rx-580,Radeon RX 580,manual
+amd-radeon-rx-580,RX 580,manual
+amd-radeon-rx-5500-xt,Radeon RX 5500 XT,manual
+amd-radeon-rx-5500-xt,RX 5500 XT,manual

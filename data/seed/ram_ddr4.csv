@@ -1,0 +1,48 @@
+# DDR4 desktop memory kits (unbuffered DIMM).
+#
+# Unlike the CPU and GPU seeds, the manufacturer is a per-row column: one file
+# holds every brand, because the split that matters for memory is DDR4 vs DDR5,
+# not who made it.
+#
+# launch_date and msrp_usd are deliberately empty. Memory SKUs trickle out
+# continuously and are street-priced from day one - there is no launch MSRP to
+# record, and inventing one would be worse than leaving it blank. Prices come
+# from the scrapers.
+slug,manufacturer,model,series,generation,launch_date,msrp_usd,memory_type,form_factor,kit_capacity_gb,module_count,module_capacity_gb,speed_mts,cas_latency,timings,voltage_v,ecc,registered,rank_per_module,overclock_profile,heat_spreader,rgb,height_mm,color,discontinued
+corsair-vengeance-lpx-ddr4-2666-cl16-16gb-2x8,corsair,Vengeance LPX DDR4-2666 CL16 16GB (2x8GB),Vengeance LPX,DDR4,,,DDR4,DIMM,16,2,8,2666,16,16-18-18-35,1.2,0,0,single,XMP 2.0,1,0,34,Black,0
+corsair-vengeance-lpx-ddr4-3200-cl16-16gb-2x8,corsair,Vengeance LPX DDR4-3200 CL16 16GB (2x8GB),Vengeance LPX,DDR4,,,DDR4,DIMM,16,2,8,3200,16,16-18-18-36,1.35,0,0,single,XMP 2.0,1,0,34,Black,0
+corsair-vengeance-lpx-ddr4-3200-cl16-32gb-2x16,corsair,Vengeance LPX DDR4-3200 CL16 32GB (2x16GB),Vengeance LPX,DDR4,,,DDR4,DIMM,32,2,16,3200,16,16-20-20-38,1.35,0,0,dual,XMP 2.0,1,0,34,Black,0
+corsair-vengeance-lpx-ddr4-3200-cl16-64gb-4x16,corsair,Vengeance LPX DDR4-3200 CL16 64GB (4x16GB),Vengeance LPX,DDR4,,,DDR4,DIMM,64,4,16,3200,16,16-20-20-38,1.35,0,0,dual,XMP 2.0,1,0,34,Black,0
+corsair-vengeance-lpx-ddr4-3600-cl18-32gb-2x16,corsair,Vengeance LPX DDR4-3600 CL18 32GB (2x16GB),Vengeance LPX,DDR4,,,DDR4,DIMM,32,2,16,3600,18,18-22-22-42,1.35,0,0,dual,XMP 2.0,1,0,34,Black,0
+corsair-vengeance-rgb-pro-ddr4-3200-cl16-16gb-2x8,corsair,Vengeance RGB Pro DDR4-3200 CL16 16GB (2x8GB),Vengeance RGB Pro,DDR4,,,DDR4,DIMM,16,2,8,3200,16,16-18-18-36,1.35,0,0,single,XMP 2.0,1,1,51,Black,0
+corsair-vengeance-rgb-pro-ddr4-3600-cl18-32gb-2x16,corsair,Vengeance RGB Pro DDR4-3600 CL18 32GB (2x16GB),Vengeance RGB Pro,DDR4,,,DDR4,DIMM,32,2,16,3600,18,18-22-22-42,1.35,0,0,dual,XMP 2.0,1,1,51,Black,0
+corsair-dominator-platinum-rgb-ddr4-3600-cl18-32gb-2x16,corsair,Dominator Platinum RGB DDR4-3600 CL18 32GB (2x16GB),Dominator Platinum RGB,DDR4,,,DDR4,DIMM,32,2,16,3600,18,18-19-19-39,1.35,0,0,dual,XMP 2.0,1,1,56,Black,0
+gskill-aegis-ddr4-3200-cl16-16gb-2x8,gskill,Aegis DDR4-3200 CL16 16GB (2x8GB),Aegis,DDR4,,,DDR4,DIMM,16,2,8,3200,16,16-18-18-38,1.35,0,0,single,XMP 2.0,1,0,40,Black,0
+gskill-ripjaws-v-ddr4-3200-cl16-16gb-2x8,gskill,Ripjaws V DDR4-3200 CL16 16GB (2x8GB),Ripjaws V,DDR4,,,DDR4,DIMM,16,2,8,3200,16,16-18-18-38,1.35,0,0,single,XMP 2.0,1,0,42,Black,0
+gskill-ripjaws-v-ddr4-3200-cl16-32gb-2x16,gskill,Ripjaws V DDR4-3200 CL16 32GB (2x16GB),Ripjaws V,DDR4,,,DDR4,DIMM,32,2,16,3200,16,16-18-18-38,1.35,0,0,dual,XMP 2.0,1,0,42,Black,0
+gskill-ripjaws-v-ddr4-3600-cl16-16gb-2x8,gskill,Ripjaws V DDR4-3600 CL16 16GB (2x8GB),Ripjaws V,DDR4,,,DDR4,DIMM,16,2,8,3600,16,16-19-19-39,1.35,0,0,single,XMP 2.0,1,0,42,Black,0
+gskill-ripjaws-v-ddr4-3600-cl16-32gb-2x16,gskill,Ripjaws V DDR4-3600 CL16 32GB (2x16GB),Ripjaws V,DDR4,,,DDR4,DIMM,32,2,16,3600,16,16-19-19-39,1.35,0,0,dual,XMP 2.0,1,0,42,Black,0
+gskill-flare-x-ddr4-3200-cl14-16gb-2x8,gskill,Flare X DDR4-3200 CL14 16GB (2x8GB),Flare X,DDR4,,,DDR4,DIMM,16,2,8,3200,14,14-14-14-34,1.35,0,0,single,XMP 2.0,1,0,40,Black,1
+gskill-trident-z-rgb-ddr4-3600-cl16-32gb-2x16,gskill,Trident Z RGB DDR4-3600 CL16 32GB (2x16GB),Trident Z RGB,DDR4,,,DDR4,DIMM,32,2,16,3600,16,16-19-19-39,1.35,0,0,dual,XMP 2.0,1,1,44,Black,0
+gskill-trident-z-neo-ddr4-3600-cl16-32gb-2x16,gskill,Trident Z Neo DDR4-3600 CL16 32GB (2x16GB),Trident Z Neo,DDR4,,,DDR4,DIMM,32,2,16,3600,16,16-19-19-39,1.35,0,0,dual,XMP 2.0,1,1,44,Black / Silver,0
+kingston-fury-beast-ddr4-2666-cl16-8gb-1x8,kingston,FURY Beast DDR4-2666 CL16 8GB (1x8GB),FURY Beast,DDR4,,,DDR4,DIMM,8,1,8,2666,16,16-18-18-39,1.2,0,0,single,XMP 2.0,1,0,34.9,Black,0
+kingston-fury-beast-ddr4-3200-cl16-16gb-2x8,kingston,FURY Beast DDR4-3200 CL16 16GB (2x8GB),FURY Beast,DDR4,,,DDR4,DIMM,16,2,8,3200,16,16-18-18-36,1.35,0,0,single,XMP 2.0,1,0,34.9,Black,0
+kingston-fury-beast-ddr4-3200-cl16-32gb-2x16,kingston,FURY Beast DDR4-3200 CL16 32GB (2x16GB),FURY Beast,DDR4,,,DDR4,DIMM,32,2,16,3200,16,16-20-20-39,1.35,0,0,dual,XMP 2.0,1,0,34.9,Black,0
+kingston-fury-beast-rgb-ddr4-3600-cl18-32gb-2x16,kingston,FURY Beast RGB DDR4-3600 CL18 32GB (2x16GB),FURY Beast RGB,DDR4,,,DDR4,DIMM,32,2,16,3600,18,18-22-22-39,1.35,0,0,dual,XMP 2.0,1,1,42.2,Black,0
+kingston-fury-renegade-ddr4-3600-cl16-32gb-2x16,kingston,FURY Renegade DDR4-3600 CL16 32GB (2x16GB),FURY Renegade,DDR4,,,DDR4,DIMM,32,2,16,3600,16,16-20-20-38,1.35,0,0,dual,XMP 2.0,1,0,39.2,Black,0
+kingston-valueram-ddr4-2666-cl19-8gb-1x8,kingston,ValueRAM DDR4-2666 CL19 8GB (1x8GB),ValueRAM,DDR4,,,DDR4,DIMM,8,1,8,2666,19,19-19-19-43,1.2,0,0,single,JEDEC,0,0,31.25,Green,0
+kingston-valueram-ddr4-3200-cl22-16gb-1x16,kingston,ValueRAM DDR4-3200 CL22 16GB (1x16GB),ValueRAM,DDR4,,,DDR4,DIMM,16,1,16,3200,22,22-22-22-52,1.2,0,0,dual,JEDEC,0,0,31.25,Green,0
+crucial-ddr4-2666-cl19-16gb-2x8,crucial,DDR4-2666 CL19 16GB (2x8GB),Crucial,DDR4,,,DDR4,DIMM,16,2,8,2666,19,19-19-19-43,1.2,0,0,single,JEDEC,0,0,31.25,Green,0
+crucial-ddr4-3200-cl22-8gb-1x8,crucial,DDR4-3200 CL22 8GB (1x8GB),Crucial,DDR4,,,DDR4,DIMM,8,1,8,3200,22,22-22-22-52,1.2,0,0,single,JEDEC,0,0,31.25,Green,0
+crucial-ddr4-3200-cl22-16gb-1x16,crucial,DDR4-3200 CL22 16GB (1x16GB),Crucial,DDR4,,,DDR4,DIMM,16,1,16,3200,22,22-22-22-52,1.2,0,0,dual,JEDEC,0,0,31.25,Green,0
+crucial-ballistix-ddr4-3200-cl16-16gb-2x8,crucial,Ballistix DDR4-3200 CL16 16GB (2x8GB),Ballistix,DDR4,,,DDR4,DIMM,16,2,8,3200,16,16-18-18-36,1.35,0,0,single,XMP 2.0,1,0,39.17,Black,1
+crucial-ballistix-ddr4-3600-cl16-32gb-2x16,crucial,Ballistix DDR4-3600 CL16 32GB (2x16GB),Ballistix,DDR4,,,DDR4,DIMM,32,2,16,3600,16,16-18-18-38,1.35,0,0,dual,XMP 2.0,1,0,39.17,Black,1
+adata-premier-ddr4-2666-cl19-8gb-1x8,adata,Premier DDR4-2666 CL19 8GB (1x8GB),Premier,DDR4,,,DDR4,DIMM,8,1,8,2666,19,19-19-19-43,1.2,0,0,single,JEDEC,0,0,31.25,Green,0
+adata-xpg-gammix-d30-ddr4-3200-cl16-16gb-2x8,adata,XPG GAMMIX D30 DDR4-3200 CL16 16GB (2x8GB),XPG GAMMIX D30,DDR4,,,DDR4,DIMM,16,2,8,3200,16,16-20-20-38,1.35,0,0,single,XMP 2.0,1,0,43,Black,0
+adata-xpg-spectrix-d60g-ddr4-3600-cl18-16gb-2x8,adata,XPG SPECTRIX D60G DDR4-3600 CL18 16GB (2x8GB),XPG SPECTRIX D60G,DDR4,,,DDR4,DIMM,16,2,8,3600,18,18-20-20-42,1.35,0,0,single,XMP 2.0,1,1,44,Black,1
+teamgroup-elite-ddr4-3200-cl22-16gb-1x16,teamgroup,Elite DDR4-3200 CL22 16GB (1x16GB),Elite,DDR4,,,DDR4,DIMM,16,1,16,3200,22,22-22-22-52,1.2,0,0,dual,JEDEC,0,0,32,Green,0
+teamgroup-t-force-vulcan-z-ddr4-3200-cl16-16gb-2x8,teamgroup,T-FORCE VULCAN Z DDR4-3200 CL16 16GB (2x8GB),T-FORCE VULCAN Z,DDR4,,,DDR4,DIMM,16,2,8,3200,16,16-20-20-40,1.35,0,0,single,XMP 2.0,1,0,32,Grey,0
+teamgroup-t-force-delta-rgb-ddr4-3600-cl18-32gb-2x16,teamgroup,T-FORCE DELTA RGB DDR4-3600 CL18 32GB (2x16GB),T-FORCE DELTA RGB,DDR4,,,DDR4,DIMM,32,2,16,3600,18,18-22-22-42,1.35,0,0,dual,XMP 2.0,1,1,49,Black,0
+patriot-signature-ddr4-2666-cl19-8gb-1x8,patriot,Signature Line DDR4-2666 CL19 8GB (1x8GB),Signature Line,DDR4,,,DDR4,DIMM,8,1,8,2666,19,19-19-19-43,1.2,0,0,single,JEDEC,0,0,31.25,Green,0
+patriot-viper-steel-ddr4-3600-cl18-32gb-2x16,patriot,Viper Steel DDR4-3600 CL18 32GB (2x16GB),Viper Steel,DDR4,,,DDR4,DIMM,32,2,16,3600,18,18-22-22-42,1.35,0,0,dual,XMP 2.0,1,0,44,Grey,0
+patriot-viper-steel-ddr4-4400-cl19-16gb-2x8,patriot,Viper Steel DDR4-4400 CL19 16GB (2x8GB),Viper Steel,DDR4,,,DDR4,DIMM,16,2,8,4400,19,19-19-19-39,1.45,0,0,single,XMP 2.0,1,0,44,Grey,0

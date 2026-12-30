@@ -1,0 +1,131 @@
+{% extends "base.html" %}
+{% from "_shared.html" import sort_link, stats_bar, no_price_notice, product_tags %}
+{% block title %}Memory Catalog — Market Agent{% endblock %}
+
+{% macro th(key, label) %}{{ sort_link(key, label, sort, dir, query_string) }}{% endmacro %}
+
+{% block content %}
+{{ stats_bar(stats, 'ram') }}
+{{ no_price_notice(stats) }}
+
+<form class="filters" method="get" action="/ram">
+  <input type="search" name="q" value="{{ filters.q }}" placeholder="Search — line or spec, e.g. Vengeance, 6000MHz">
+
+  <select name="manufacturer">
+    <option value="">All brands</option>
+    {% for m in options.manufacturers %}
+      <option value="{{ m.slug }}" {% if filters.manufacturer == m.slug %}selected{% endif %}>{{ m.name }}</option>
+    {% endfor %}
+  </select>
+
+  <select name="memory_type">
+    <option value="">DDR4 + DDR5</option>
+    {% for t in options.memory_types %}
+      <option value="{{ t }}" {% if filters.memory_type == t %}selected{% endif %}>{{ t }}</option>
+    {% endfor %}
+  </select>
+
+  <select name="capacity">
+    <option value="">Any capacity</option>
+    {% for c in options.capacities %}
+      <option value="{{ c }}" {% if filters.capacity == c %}selected{% endif %}>{{ c }} GB kit</option>
+    {% endfor %}
+  </select>
+
+  <select name="module_count">
+    <option value="">Any kit</option>
+    {% for n in options.module_counts %}
+      <option value="{{ n }}" {% if filters.module_count == n %}selected{% endif %}>{{ n }} module{{ '' if n == 1 else 's' }}</option>
+    {% endfor %}
+  </select>
+
+  <select name="min_speed">
+    <option value="">Any speed</option>
+    {% for s in options.speeds %}
+      <option value="{{ s }}" {% if filters.min_speed == s %}selected{% endif %}>{{ s }} MT/s+</option>
+    {% endfor %}
+  </select>
+
+  <select name="max_cas">
+    <option value="">Any latency</option>
+    {% for c in options.cas_latencies %}
+      <option value="{{ c }}" {% if filters.max_cas == c %}selected{% endif %}>CL{{ c }} or tighter</option>
+    {% endfor %}
+  </select>
+
+  {# EXPO-only kits boot at JEDEC speed on Intel boards, and XMP-only kits do
+     the same on AM5 - so the profile is a compatibility filter, not a detail. #}
+  <select name="overclock_profile">
+    <option value="">Any profile</option>
+    {% for p in options.overclock_profiles %}
+      <option value="{{ p }}" {% if filters.overclock_profile == p %}selected{% endif %}>{{ p }}</option>
+    {% endfor %}
+  </select>
+
+  <select name="max_height">
+    <option value="">Any height</option>
+    {% for h in [32, 35, 40, 45] %}
+      <option value="{{ h }}" {% if filters.max_height == h %}selected{% endif %}>&le; {{ h }} mm</option>
+    {% endfor %}
+  </select>
+
+  <label class="check"><input type="checkbox" name="rgb" value="true" {% if filters.rgb %}checked{% endif %}> RGB</label>
+  <label class="check"><input type="checkbox" name="available" value="true" {% if filters.available %}checked{% endif %}> Current</label>
+
+  <input type="hidden" name="sort" value="{{ sort }}">
+  <input type="hidden" name="dir" value="{{ dir }}">
+  <button type="submit">Filter</button>
+  <a class="reset" href="/ram">Reset</a>
+</form>
+
+<p class="result-count">{{ products|length }} result{{ '' if products|length == 1 else 's' }}</p>
+
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr>
+        <th>{{ th('name', 'Memory kit') }}</th>
+        <th>{{ th('generation', 'Type') }}</th>
+        <th class="num">{{ th('capacity', 'Kit') }}</th>
+        <th class="num">{{ th('modules', 'Modules') }}</th>
+        <th class="num">{{ th('speed', 'Speed') }}</th>
+        <th class="num">{{ th('cas', 'CAS') }}</th>
+        <th>Timings</th>
+        <th class="num">{{ th('latency', 'Latency') }}</th>
+        <th class="num">{{ th('bandwidth', 'Per channel') }}</th>
+        <th class="num">{{ th('voltage', 'Voltage') }}</th>
+        <th>Profile</th>
+        <th class="num">{{ th('height', 'Height') }}</th>
+        <th class="num">{{ th('price', 'Best price') }}</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for p in products %}
+      <tr>
+        <td class="name"><a href="/ram/{{ p.slug }}">{{ p.full_name }}</a>{{ product_tags(p) }}</td>
+        <td>{{ p.memory_type or '—' }}</td>
+        <td class="num">{{ p.kit_capacity_gb ~ ' GB' if p.kit_capacity_gb else '—' }}</td>
+        <td class="num">{{ (p.module_count ~ 'x' ~ p.module_capacity_gb ~ 'GB') if p.module_count else '—' }}</td>
+        <td class="num">{{ p.speed_mts | num }}</td>
+        <td class="num">{{ 'CL' ~ p.cas_latency if p.cas_latency else '—' }}</td>
+        <td class="igpu">{{ p.timings or '—' }}</td>
+        <td class="num">{{ p.latency_ns ~ ' ns' if p.latency_ns else '—' }}</td>
+        <td class="num">{{ p.bandwidth_gb_s ~ ' GB/s' if p.bandwidth_gb_s else '—' }}</td>
+        <td class="num">{{ p.voltage_v ~ ' V' if p.voltage_v else '—' }}</td>
+        <td class="igpu">{{ p.overclock_profile or '—' }}</td>
+        <td class="num">{{ p.height_mm ~ ' mm' if p.height_mm else '—' }}</td>
+        <td class="num price">{{ p.best_price_cents | czk }}</td>
+      </tr>
+      {% else %}
+      <tr><td colspan="13" class="empty">No memory kits match those filters.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+
+<p class="hint">
+  Latency is the figure that compares kits across speeds: CL ÷ (MT/s ÷ 2) × 1000.
+  DDR4-3200 CL16 and DDR5-6000 CL30 are both 10 ns — the DDR5 kit simply moves
+  far more per transfer. Bandwidth is per channel; a dual-channel board sees twice it.
+</p>
+{% endblock %}

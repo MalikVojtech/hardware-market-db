@@ -1,0 +1,64 @@
+slug,model,series,generation,launch_date,msrp_usd,gpu_chip,architecture,process_node,shading_units,compute_units,rt_cores,tensor_cores,base_clock_mhz,boost_clock_mhz,vram_gb,vram_type,vram_bus_bits,vram_speed_gbps,tdp_w,recommended_psu_w,power_connectors,pcie_interface,slot_width,discontinued
+nvidia-geforce-gtx-950,GeForce GTX 950,GeForce 900,Maxwell,2015-08-20,159,GM206,Maxwell 2.0,TSMC 28nm,768,6,,,1024,1188,2,GDDR5,128,6.6,90,350,1x 6-pin,PCIe 3.0 x16,2,1
+nvidia-geforce-gtx-960,GeForce GTX 960 2GB,GeForce 900,Maxwell,2015-01-22,199,GM206,Maxwell 2.0,TSMC 28nm,1024,8,,,1127,1178,2,GDDR5,128,7.0,120,400,1x 6-pin,PCIe 3.0 x16,2,1
+nvidia-geforce-gtx-960-4gb,GeForce GTX 960 4GB,GeForce 900,Maxwell,2015-01-22,239,GM206,Maxwell 2.0,TSMC 28nm,1024,8,,,1127,1178,4,GDDR5,128,7.0,120,400,1x 6-pin,PCIe 3.0 x16,2,1
+nvidia-geforce-gtx-970,GeForce GTX 970,GeForce 900,Maxwell,2014-09-19,329,GM204,Maxwell 2.0,TSMC 28nm,1664,13,,,1050,1178,4,GDDR5,256,7.0,145,500,2x 6-pin,PCIe 3.0 x16,2,1
+nvidia-geforce-gtx-980,GeForce GTX 980,GeForce 900,Maxwell,2014-09-19,549,GM204,Maxwell 2.0,TSMC 28nm,2048,16,,,1126,1216,4,GDDR5,256,7.0,165,500,2x 6-pin,PCIe 3.0 x16,2,1
+nvidia-geforce-gtx-980-ti,GeForce GTX 980 Ti,GeForce 900,Maxwell,2015-06-01,649,GM200,Maxwell 2.0,TSMC 28nm,2816,22,,,1000,1075,6,GDDR5,384,7.0,250,600,1x 6-pin + 1x 8-pin,PCIe 3.0 x16,2,1
+nvidia-geforce-gt-1030,GeForce GT 1030,GeForce 10,Pascal,2017-05-17,79,GP108,Pascal,Samsung 14nm,384,3,,,1227,1468,2,GDDR5,64,6.0,30,300,None,PCIe 3.0 x4,1,1
+nvidia-geforce-gt-1030-ddr4,GeForce GT 1030 DDR4,GeForce 10,Pascal,2018-03-15,79,GP108,Pascal,Samsung 14nm,384,3,,,1152,1379,2,DDR4,64,2.1,20,300,None,PCIe 3.0 x4,1,1
+nvidia-geforce-gtx-1050,GeForce GTX 1050 2GB,GeForce 10,Pascal,2016-10-25,109,GP107,Pascal,Samsung 14nm,640,5,,,1354,1455,2,GDDR5,128,7.0,75,300,None,PCIe 3.0 x16,2,1
+nvidia-geforce-gtx-1050-3gb,GeForce GTX 1050 3GB,GeForce 10,Pascal,2018-05-21,,GP107,Pascal,Samsung 14nm,768,6,,,1392,1518,3,GDDR5,96,7.0,75,300,None,PCIe 3.0 x16,2,1
+nvidia-geforce-gtx-1050-ti,GeForce GTX 1050 Ti,GeForce 10,Pascal,2016-10-25,139,GP107,Pascal,Samsung 14nm,768,6,,,1290,1392,4,GDDR5,128,7.0,75,300,None,PCIe 3.0 x16,2,1
+nvidia-geforce-gtx-1060-3gb,GeForce GTX 1060 3GB,GeForce 10,Pascal,2016-08-18,199,GP106,Pascal,TSMC 16nm,1152,9,,,1506,1708,3,GDDR5,192,8.0,120,400,1x 6-pin,PCIe 3.0 x16,2,1
+nvidia-geforce-gtx-1060-6gb,GeForce GTX 1060 6GB,GeForce 10,Pascal,2016-07-19,249,GP106,Pascal,TSMC 16nm,1280,10,,,1506,1708,6,GDDR5,192,8.0,120,400,1x 6-pin,PCIe 3.0 x16,2,1
+nvidia-geforce-gtx-1070,GeForce GTX 1070,GeForce 10,Pascal,2016-06-10,379,GP104,Pascal,TSMC 16nm,1920,15,,,1506,1683,8,GDDR5,256,8.0,150,500,1x 8-pin,PCIe 3.0 x16,2,1
+nvidia-geforce-gtx-1070-ti,GeForce GTX 1070 Ti,GeForce 10,Pascal,2017-11-02,449,GP104,Pascal,TSMC 16nm,2432,19,,,1607,1683,8,GDDR5,256,8.0,180,500,1x 8-pin,PCIe 3.0 x16,2,1
+nvidia-geforce-gtx-1080,GeForce GTX 1080,GeForce 10,Pascal,2016-05-27,599,GP104,Pascal,TSMC 16nm,2560,20,,,1607,1733,8,GDDR5X,256,10.0,180,500,1x 8-pin,PCIe 3.0 x16,2,1
+nvidia-geforce-gtx-1080-ti,GeForce GTX 1080 Ti,GeForce 10,Pascal,2017-03-10,699,GP102,Pascal,TSMC 16nm,3584,28,,,1480,1582,11,GDDR5X,352,11.0,250,600,1x 6-pin + 1x 8-pin,PCIe 3.0 x16,2,1
+nvidia-geforce-gtx-1630,GeForce GTX 1630,GeForce 16,Turing,2022-06-28,150,TU117,Turing,TSMC 12nm,512,8,,,1740,1785,4,GDDR6,64,12.0,75,300,None,PCIe 3.0 x16,2,1
+nvidia-geforce-gtx-1650,GeForce GTX 1650,GeForce 16,Turing,2019-04-23,149,TU117,Turing,TSMC 12nm,896,14,,,1485,1665,4,GDDR5,128,8.0,75,300,None,PCIe 3.0 x16,2,1
+nvidia-geforce-gtx-1650-gddr6,GeForce GTX 1650 GDDR6,GeForce 16,Turing,2020-04-03,149,TU117,Turing,TSMC 12nm,896,14,,,1410,1590,4,GDDR6,128,12.0,75,300,None,PCIe 3.0 x16,2,1
+nvidia-geforce-gtx-1650-super,GeForce GTX 1650 SUPER,GeForce 16,Turing,2019-11-22,159,TU116,Turing,TSMC 12nm,1280,20,,,1530,1725,4,GDDR6,128,12.0,100,350,1x 6-pin,PCIe 3.0 x16,2,1
+nvidia-geforce-gtx-1660,GeForce GTX 1660,GeForce 16,Turing,2019-03-14,219,TU116,Turing,TSMC 12nm,1408,22,,,1530,1785,6,GDDR5,192,8.0,120,450,1x 8-pin,PCIe 3.0 x16,2,1
+nvidia-geforce-gtx-1660-super,GeForce GTX 1660 SUPER,GeForce 16,Turing,2019-10-29,229,TU116,Turing,TSMC 12nm,1408,22,,,1530,1785,6,GDDR6,192,14.0,125,450,1x 8-pin,PCIe 3.0 x16,2,1
+nvidia-geforce-gtx-1660-ti,GeForce GTX 1660 Ti,GeForce 16,Turing,2019-02-22,279,TU116,Turing,TSMC 12nm,1536,24,,,1500,1770,6,GDDR6,192,12.0,120,450,1x 8-pin,PCIe 3.0 x16,2,1
+nvidia-geforce-rtx-2060,GeForce RTX 2060 6GB,GeForce RTX 20,Turing,2019-01-15,349,TU106,Turing,TSMC 12nm,1920,30,30,240,1365,1680,6,GDDR6,192,14.0,160,500,1x 8-pin,PCIe 3.0 x16,2,1
+nvidia-geforce-rtx-2060-12gb,GeForce RTX 2060 12GB,GeForce RTX 20,Turing,2021-12-07,,TU106,Turing,TSMC 12nm,2176,34,34,272,1470,1650,12,GDDR6,192,14.0,184,550,1x 8-pin,PCIe 3.0 x16,2,1
+nvidia-geforce-rtx-2060-super,GeForce RTX 2060 SUPER,GeForce RTX 20,Turing,2019-07-09,399,TU106,Turing,TSMC 12nm,2176,34,34,272,1470,1650,8,GDDR6,256,14.0,175,550,1x 8-pin,PCIe 3.0 x16,2,1
+nvidia-geforce-rtx-2070,GeForce RTX 2070,GeForce RTX 20,Turing,2018-10-17,499,TU106,Turing,TSMC 12nm,2304,36,36,288,1410,1620,8,GDDR6,256,14.0,175,550,1x 8-pin,PCIe 3.0 x16,2,1
+nvidia-geforce-rtx-2070-super,GeForce RTX 2070 SUPER,GeForce RTX 20,Turing,2019-07-09,499,TU104,Turing,TSMC 12nm,2560,40,40,320,1605,1770,8,GDDR6,256,14.0,215,650,1x 6-pin + 1x 8-pin,PCIe 3.0 x16,2,1
+nvidia-geforce-rtx-2080,GeForce RTX 2080,GeForce RTX 20,Turing,2018-09-20,699,TU104,Turing,TSMC 12nm,2944,46,46,368,1515,1710,8,GDDR6,256,14.0,215,650,1x 6-pin + 1x 8-pin,PCIe 3.0 x16,2,1
+nvidia-geforce-rtx-2080-super,GeForce RTX 2080 SUPER,GeForce RTX 20,Turing,2019-07-23,699,TU104,Turing,TSMC 12nm,3072,48,48,384,1650,1815,8,GDDR6,256,15.5,250,650,1x 6-pin + 1x 8-pin,PCIe 3.0 x16,2,1
+nvidia-geforce-rtx-2080-ti,GeForce RTX 2080 Ti,GeForce RTX 20,Turing,2018-09-20,999,TU102,Turing,TSMC 12nm,4352,68,68,544,1350,1545,11,GDDR6,352,14.0,250,650,2x 8-pin,PCIe 3.0 x16,2,1
+nvidia-geforce-rtx-3050,GeForce RTX 3050 8GB,GeForce RTX 30,Ampere,2022-01-27,249,GA106,Ampere,Samsung 8nm,2560,20,20,80,1552,1777,8,GDDR6,128,14.0,130,550,1x 8-pin,PCIe 4.0 x16,2,0
+nvidia-geforce-rtx-3050-6gb,GeForce RTX 3050 6GB,GeForce RTX 30,Ampere,2024-02-01,179,GA107,Ampere,Samsung 8nm,2304,18,18,72,1042,1470,6,GDDR6,96,14.0,70,300,None,PCIe 4.0 x8,2,0
+nvidia-geforce-rtx-3060,GeForce RTX 3060 12GB,GeForce RTX 30,Ampere,2021-02-25,329,GA106,Ampere,Samsung 8nm,3584,28,28,112,1320,1777,12,GDDR6,192,15.0,170,550,1x 8-pin,PCIe 4.0 x16,2,0
+nvidia-geforce-rtx-3060-8gb,GeForce RTX 3060 8GB,GeForce RTX 30,Ampere,2022-10-01,329,GA106,Ampere,Samsung 8nm,3584,28,28,112,1320,1777,8,GDDR6,128,15.0,170,550,1x 8-pin,PCIe 4.0 x16,2,0
+nvidia-geforce-rtx-3060-ti,GeForce RTX 3060 Ti,GeForce RTX 30,Ampere,2020-12-02,399,GA104,Ampere,Samsung 8nm,4864,38,38,152,1410,1665,8,GDDR6,256,14.0,200,600,1x 12-pin,PCIe 4.0 x16,2,0
+nvidia-geforce-rtx-3060-ti-gddr6x,GeForce RTX 3060 Ti GDDR6X,GeForce RTX 30,Ampere,2022-10-11,399,GA104,Ampere,Samsung 8nm,4864,38,38,152,1410,1665,8,GDDR6X,256,19.0,200,600,1x 12-pin,PCIe 4.0 x16,2,0
+nvidia-geforce-rtx-3070,GeForce RTX 3070,GeForce RTX 30,Ampere,2020-10-29,499,GA104,Ampere,Samsung 8nm,5888,46,46,184,1500,1725,8,GDDR6,256,14.0,220,650,1x 12-pin,PCIe 4.0 x16,2,0
+nvidia-geforce-rtx-3070-ti,GeForce RTX 3070 Ti,GeForce RTX 30,Ampere,2021-06-10,599,GA104,Ampere,Samsung 8nm,6144,48,48,192,1575,1770,8,GDDR6X,256,19.0,290,750,1x 12-pin,PCIe 4.0 x16,2,0
+nvidia-geforce-rtx-3080,GeForce RTX 3080 10GB,GeForce RTX 30,Ampere,2020-09-17,699,GA102,Ampere,Samsung 8nm,8704,68,68,272,1440,1710,10,GDDR6X,320,19.0,320,750,1x 12-pin,PCIe 4.0 x16,2,0
+nvidia-geforce-rtx-3080-12gb,GeForce RTX 3080 12GB,GeForce RTX 30,Ampere,2022-01-11,799,GA102,Ampere,Samsung 8nm,8960,70,70,280,1260,1710,12,GDDR6X,384,19.0,350,750,1x 12-pin,PCIe 4.0 x16,2,0
+nvidia-geforce-rtx-3080-ti,GeForce RTX 3080 Ti,GeForce RTX 30,Ampere,2021-06-03,1199,GA102,Ampere,Samsung 8nm,10240,80,80,320,1365,1665,12,GDDR6X,384,19.0,350,750,1x 12-pin,PCIe 4.0 x16,2,0
+nvidia-geforce-rtx-3090,GeForce RTX 3090,GeForce RTX 30,Ampere,2020-09-24,1499,GA102,Ampere,Samsung 8nm,10496,82,82,328,1395,1695,24,GDDR6X,384,19.5,350,750,1x 12-pin,PCIe 4.0 x16,3,0
+nvidia-geforce-rtx-3090-ti,GeForce RTX 3090 Ti,GeForce RTX 30,Ampere,2022-03-29,1999,GA102,Ampere,Samsung 8nm,10752,84,84,336,1560,1860,24,GDDR6X,384,21.0,450,850,1x 16-pin 12VHPWR,PCIe 4.0 x16,3,0
+nvidia-geforce-rtx-4060,GeForce RTX 4060,GeForce RTX 40,Ada Lovelace,2023-06-29,299,AD107,Ada Lovelace,TSMC 4nm,3072,24,24,96,1830,2460,8,GDDR6,128,17.0,115,550,1x 8-pin,PCIe 4.0 x8,2,0
+nvidia-geforce-rtx-4060-ti-8gb,GeForce RTX 4060 Ti 8GB,GeForce RTX 40,Ada Lovelace,2023-05-24,399,AD106,Ada Lovelace,TSMC 4nm,4352,34,34,136,2310,2535,8,GDDR6,128,18.0,160,550,1x 8-pin,PCIe 4.0 x8,2,0
+nvidia-geforce-rtx-4060-ti-16gb,GeForce RTX 4060 Ti 16GB,GeForce RTX 40,Ada Lovelace,2023-07-18,499,AD106,Ada Lovelace,TSMC 4nm,4352,34,34,136,2310,2535,16,GDDR6,128,18.0,165,600,1x 8-pin,PCIe 4.0 x8,2,0
+nvidia-geforce-rtx-4070,GeForce RTX 4070,GeForce RTX 40,Ada Lovelace,2023-04-13,599,AD104,Ada Lovelace,TSMC 4nm,5888,46,46,184,1920,2475,12,GDDR6X,192,21.0,200,650,1x 16-pin 12VHPWR,PCIe 4.0 x16,2,0
+nvidia-geforce-rtx-4070-super,GeForce RTX 4070 SUPER,GeForce RTX 40,Ada Lovelace,2024-01-17,599,AD104,Ada Lovelace,TSMC 4nm,7168,56,56,224,1980,2475,12,GDDR6X,192,21.0,220,700,1x 16-pin 12VHPWR,PCIe 4.0 x16,2,0
+nvidia-geforce-rtx-4070-ti,GeForce RTX 4070 Ti,GeForce RTX 40,Ada Lovelace,2023-01-05,799,AD104,Ada Lovelace,TSMC 4nm,7680,60,60,240,2310,2610,12,GDDR6X,192,21.0,285,700,1x 16-pin 12VHPWR,PCIe 4.0 x16,2,0
+nvidia-geforce-rtx-4070-ti-super,GeForce RTX 4070 Ti SUPER,GeForce RTX 40,Ada Lovelace,2024-01-24,799,AD103,Ada Lovelace,TSMC 4nm,8448,66,66,264,2340,2610,16,GDDR6X,256,21.0,285,700,1x 16-pin 12VHPWR,PCIe 4.0 x16,2,0
+nvidia-geforce-rtx-4080,GeForce RTX 4080,GeForce RTX 40,Ada Lovelace,2022-11-16,1199,AD103,Ada Lovelace,TSMC 4nm,9728,76,76,304,2205,2505,16,GDDR6X,256,22.4,320,750,1x 16-pin 12VHPWR,PCIe 4.0 x16,3,1
+nvidia-geforce-rtx-4080-super,GeForce RTX 4080 SUPER,GeForce RTX 40,Ada Lovelace,2024-01-31,999,AD103,Ada Lovelace,TSMC 4nm,10240,80,80,320,2295,2550,16,GDDR6X,256,23.0,320,750,1x 16-pin 12VHPWR,PCIe 4.0 x16,3,0
+nvidia-geforce-rtx-4090,GeForce RTX 4090,GeForce RTX 40,Ada Lovelace,2022-10-12,1599,AD102,Ada Lovelace,TSMC 4nm,16384,128,128,512,2235,2520,24,GDDR6X,384,21.0,450,850,1x 16-pin 12VHPWR,PCIe 4.0 x16,3,0
+nvidia-geforce-rtx-5050,GeForce RTX 5050,GeForce RTX 50,Blackwell,2025-07-01,249,GB207,Blackwell 2.0,TSMC 4nm,2560,20,20,80,2317,2572,8,GDDR6,128,20.0,130,550,1x 8-pin,PCIe 5.0 x8,2,0
+nvidia-geforce-rtx-5060,GeForce RTX 5060,GeForce RTX 50,Blackwell,2025-05-19,299,GB206,Blackwell 2.0,TSMC 4nm,3840,30,30,120,2280,2497,8,GDDR7,128,28.0,145,550,1x 8-pin,PCIe 5.0 x8,2,0
+nvidia-geforce-rtx-5060-ti-8gb,GeForce RTX 5060 Ti 8GB,GeForce RTX 50,Blackwell,2025-04-16,379,GB206,Blackwell 2.0,TSMC 4nm,4608,36,36,144,2407,2572,8,GDDR7,128,28.0,180,600,1x 8-pin,PCIe 5.0 x8,2,0
+nvidia-geforce-rtx-5060-ti-16gb,GeForce RTX 5060 Ti 16GB,GeForce RTX 50,Blackwell,2025-04-16,429,GB206,Blackwell 2.0,TSMC 4nm,4608,36,36,144,2407,2572,16,GDDR7,128,28.0,180,600,1x 8-pin,PCIe 5.0 x8,2,0
+nvidia-geforce-rtx-5070,GeForce RTX 5070,GeForce RTX 50,Blackwell,2025-03-05,549,GB205,Blackwell 2.0,TSMC 4nm,6144,48,48,192,2325,2512,12,GDDR7,192,28.0,250,650,1x 16-pin 12V-2x6,PCIe 5.0 x16,2,0
+nvidia-geforce-rtx-5070-ti,GeForce RTX 5070 Ti,GeForce RTX 50,Blackwell,2025-02-20,749,GB203,Blackwell 2.0,TSMC 4nm,8960,70,70,280,2295,2452,16,GDDR7,256,28.0,300,750,1x 16-pin 12V-2x6,PCIe 5.0 x16,2,0
+nvidia-geforce-rtx-5080,GeForce RTX 5080,GeForce RTX 50,Blackwell,2025-01-30,999,GB203,Blackwell 2.0,TSMC 4nm,10752,84,84,336,2295,2617,16,GDDR7,256,30.0,360,850,1x 16-pin 12V-2x6,PCIe 5.0 x16,2,0
+nvidia-geforce-rtx-5090,GeForce RTX 5090,GeForce RTX 50,Blackwell,2025-01-30,1999,GB202,Blackwell 2.0,TSMC 4nm,21760,170,170,680,2017,2407,32,GDDR7,512,28.0,575,1000,1x 16-pin 12V-2x6,PCIe 5.0 x16,2,0

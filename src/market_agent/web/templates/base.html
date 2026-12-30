@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Market Agent{% endblock %}</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">
+      <span class="brand-mark">MA</span>
+      <span>Market Agent</span>
+    </a>
+
+    <nav class="tabs">
+      <a href="/" class="{% if category == 'cpu' %}active{% endif %}">Processors</a>
+      <a href="/gpus" class="{% if category == 'gpu' %}active{% endif %}">Graphics Cards</a>
+      <a href="/ram" class="{% if category == 'ram' %}active{% endif %}">Memory</a>
+    </nav>
+
+    <nav class="links">
+      <a href="/api/products">API</a>
+      <a href="/docs">Docs</a>
+    </nav>
+  </header>
+
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer>
+    <span>Hardware catalog for Czech market price monitoring.</span>
+    <span>Price collection not yet enabled.</span>
+  </footer>
+</body>
+</html>

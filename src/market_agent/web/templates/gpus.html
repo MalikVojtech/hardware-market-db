@@ -1,0 +1,108 @@
+{% extends "base.html" %}
+{% from "_shared.html" import sort_link, stats_bar, no_price_notice, product_tags %}
+{% block title %}GPU Catalog — Market Agent{% endblock %}
+
+{% macro th(key, label) %}{{ sort_link(key, label, sort, dir, query_string) }}{% endmacro %}
+
+{% block content %}
+{{ stats_bar(stats, 'gpu') }}
+{{ no_price_notice(stats) }}
+
+<form class="filters" method="get" action="/gpus">
+  <input type="search" name="q" value="{{ filters.q }}" placeholder="Search — model or alias, e.g. 4070 Ti">
+
+  <select name="manufacturer">
+    <option value="">All brands</option>
+    {% for m in options.manufacturers %}
+      <option value="{{ m.slug }}" {% if filters.manufacturer == m.slug %}selected{% endif %}>{{ m.name }}</option>
+    {% endfor %}
+  </select>
+
+  <select name="generation">
+    <option value="">All generations</option>
+    {% for g in options.generations %}
+      <option value="{{ g }}" {% if filters.generation == g %}selected{% endif %}>{{ g }}</option>
+    {% endfor %}
+  </select>
+
+  <select name="vram">
+    <option value="">Any VRAM</option>
+    <optgroup label="Exactly">
+      {% for v in options.vram_sizes %}
+        <option value="{{ v }}" {% if filters.vram == v|string %}selected{% endif %}>{{ v }} GB</option>
+      {% endfor %}
+    </optgroup>
+    {# Every capacity is offered as an exact match; only the round ones are
+       worth offering as a floor. 11 GB or 20 GB as a minimum buys nothing. #}
+    <optgroup label="At least">
+      {% for v in [4, 6, 8, 12, 16, 24] if v in options.vram_sizes %}
+        <option value="{{ v }}+" {% if filters.vram == v|string ~ '+' %}selected{% endif %}>{{ v }} GB or more</option>
+      {% endfor %}
+    </optgroup>
+  </select>
+
+  <select name="vram_type">
+    <option value="">Any memory</option>
+    {% for t in options.vram_types %}
+      <option value="{{ t }}" {% if filters.vram_type == t %}selected{% endif %}>{{ t }}</option>
+    {% endfor %}
+  </select>
+
+  <select name="max_tdp">
+    <option value="">Any power</option>
+    {% for w in [75, 150, 200, 250, 300, 400] %}
+      <option value="{{ w }}" {% if filters.max_tdp == w %}selected{% endif %}>&le; {{ w }} W</option>
+    {% endfor %}
+  </select>
+
+  <label class="check"><input type="checkbox" name="available" value="true" {% if filters.available %}checked{% endif %}> Current</label>
+
+  <input type="hidden" name="sort" value="{{ sort }}">
+  <input type="hidden" name="dir" value="{{ dir }}">
+  <button type="submit">Filter</button>
+  <a class="reset" href="/gpus">Reset</a>
+</form>
+
+<p class="result-count">{{ products|length }} result{{ '' if products|length == 1 else 's' }}</p>
+
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr>
+        <th>{{ th('name', 'Graphics card') }}</th>
+        <th>{{ th('generation', 'Generation') }}</th>
+        <th>Chip</th>
+        <th class="num">{{ th('shaders', 'Shaders') }}</th>
+        <th class="num">{{ th('boost', 'Boost') }}</th>
+        <th class="num">{{ th('vram', 'VRAM') }}</th>
+        <th>Memory</th>
+        <th class="num">{{ th('bandwidth', 'Bandwidth') }}</th>
+        <th class="num">{{ th('tdp', 'TDP') }}</th>
+        <th class="num">{{ th('launch', 'Launched') }}</th>
+        <th class="num">{{ th('msrp', 'MSRP') }}</th>
+        <th class="num">{{ th('price', 'Best price') }}</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for p in products %}
+      <tr>
+        <td class="name"><a href="/gpu/{{ p.slug }}">{{ p.full_name }}</a>{{ product_tags(p) }}</td>
+        <td>{{ p.generation or '—' }}</td>
+        <td class="igpu">{{ p.gpu_chip or '—' }}</td>
+        <td class="num">{{ p.shading_units | num }}</td>
+        <td class="num">{{ p.boost_clock_mhz | mhz }}</td>
+        <td class="num">{{ p.vram_gb ~ ' GB' if p.vram_gb else '—' }}</td>
+        <td class="igpu">{{ p.vram_type or '—' }}{% if p.vram_bus_bits %} {{ p.vram_bus_bits }}-bit{% endif %}</td>
+        <td class="num">{{ (p.bandwidth_gb_s | round | int) ~ ' GB/s' if p.bandwidth_gb_s else '—' }}</td>
+        <td class="num">{{ p.tdp_w ~ ' W' if p.tdp_w else '—' }}</td>
+        <td class="num">{{ p.launch_date or '—' }}</td>
+        <td class="num">{{ p.msrp_usd_cents | usd }}</td>
+        <td class="num price">{{ p.best_price_cents | czk }}</td>
+      </tr>
+      {% else %}
+      <tr><td colspan="12" class="empty">No graphics cards match those filters.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

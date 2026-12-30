@@ -1,0 +1,44 @@
+{# Shared building blocks for the catalog pages. #}
+
+{% macro sort_link(key, label, sort, dir, query_string) %}
+  {%- set is_active = sort == key -%}
+  {%- set next_dir = 'asc' if (is_active and dir == 'desc') else 'desc' -%}
+  <a class="sort {% if is_active %}active{% endif %}"
+     href="?{{ query_string(sort=key, dir=next_dir) }}">
+    {{- label }}<span class="arrow">{% if is_active %}{{ '▾' if dir == 'desc' else '▴' }}{% endif %}</span>
+  </a>
+{% endmacro %}
+
+{% macro stats_bar(stats, category) %}
+<section class="stats">
+  {% set c = stats.categories[category] %}
+  <div class="stat"><span class="n">{{ c.total }}</span><span class="l">{{ c.label }}</span></div>
+  {% if c.nvidia %}<div class="stat"><span class="n">{{ c.nvidia }}</span><span class="l">NVIDIA</span></div>{% endif %}
+  {% if c.amd %}<div class="stat"><span class="n">{{ c.amd }}</span><span class="l">AMD</span></div>{% endif %}
+  {% if c.intel %}<div class="stat"><span class="n">{{ c.intel }}</span><span class="l">Intel</span></div>{% endif %}
+  {# Memory spans a dozen module vendors; listing them one by one would crowd
+     the bar, so that category gets a brand count instead. #}
+  {% if c.brands > 3 %}<div class="stat"><span class="n">{{ c.brands }}</span><span class="l">brands</span></div>{% endif %}
+  <div class="stat"><span class="n">{{ stats.retailers }}</span><span class="l">retailers configured</span></div>
+  <div class="stat {% if stats.snapshots == 0 %}muted{% endif %}">
+    <span class="n">{{ stats.snapshots }}</span><span class="l">price snapshots</span>
+  </div>
+</section>
+{% endmacro %}
+
+{% macro no_price_notice(stats) %}
+{% if stats.snapshots == 0 %}
+<div class="notice">
+  <strong>No price data yet.</strong>
+  The schema, catalog and GUI are in place; scrapers are the next phase.
+  Price columns fill in automatically once they run.
+</div>
+{% endif %}
+{% endmacro %}
+
+{% macro product_tags(p) %}
+  {% if p.x3d %}<span class="tag x3d">X3D</span>{% endif %}
+  {% if p.rgb %}<span class="tag rgb">RGB</span>{% endif %}
+  {% if p.discontinued %}<span class="tag eol">EOL</span>{% endif %}
+  {% if not p.spec_verified %}<span class="tag unverified" title="Specs not yet checked against a primary source">?</span>{% endif %}
+{% endmacro %}

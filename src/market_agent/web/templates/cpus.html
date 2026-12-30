@@ -1,0 +1,94 @@
+{% extends "base.html" %}
+{% from "_shared.html" import sort_link, stats_bar, no_price_notice, product_tags %}
+{% block title %}CPU Catalog — Market Agent{% endblock %}
+
+{% macro th(key, label) %}{{ sort_link(key, label, sort, dir, query_string) }}{% endmacro %}
+
+{% block content %}
+{{ stats_bar(stats, 'cpu') }}
+{{ no_price_notice(stats) }}
+
+<form class="filters" method="get" action="/">
+  <input type="search" name="q" value="{{ filters.q }}" placeholder="Search — model or alias, e.g. 5800X3D">
+
+  <select name="manufacturer">
+    <option value="">All brands</option>
+    {% for m in options.manufacturers %}
+      <option value="{{ m.slug }}" {% if filters.manufacturer == m.slug %}selected{% endif %}>{{ m.name }}</option>
+    {% endfor %}
+  </select>
+
+  <select name="socket">
+    <option value="">All sockets</option>
+    {% for s in options.sockets %}
+      <option value="{{ s }}" {% if filters.socket == s %}selected{% endif %}>{{ s }}</option>
+    {% endfor %}
+  </select>
+
+  <select name="generation">
+    <option value="">All generations</option>
+    {% for g in options.generations %}
+      <option value="{{ g }}" {% if filters.generation == g %}selected{% endif %}>{{ g }}</option>
+    {% endfor %}
+  </select>
+
+  <select name="min_cores">
+    <option value="">Any cores</option>
+    {% for c in options.core_counts %}
+      <option value="{{ c }}" {% if filters.min_cores == c %}selected{% endif %}>{{ c }}+ cores</option>
+    {% endfor %}
+  </select>
+
+  <label class="check"><input type="checkbox" name="x3d" value="true" {% if filters.x3d %}checked{% endif %}> X3D</label>
+  <label class="check"><input type="checkbox" name="igpu" value="true" {% if filters.igpu %}checked{% endif %}> iGPU</label>
+  <label class="check"><input type="checkbox" name="available" value="true" {% if filters.available %}checked{% endif %}> Current</label>
+
+  <input type="hidden" name="sort" value="{{ sort }}">
+  <input type="hidden" name="dir" value="{{ dir }}">
+  <button type="submit">Filter</button>
+  <a class="reset" href="/">Reset</a>
+</form>
+
+<p class="result-count">{{ products|length }} result{{ '' if products|length == 1 else 's' }}</p>
+
+<div class="table-scroll">
+  <table>
+    <thead>
+      <tr>
+        <th>{{ th('name', 'Processor') }}</th>
+        <th>{{ th('generation', 'Generation') }}</th>
+        <th>{{ th('socket', 'Socket') }}</th>
+        <th class="num">{{ th('cores', 'Cores') }}</th>
+        <th class="num">{{ th('threads', 'Threads') }}</th>
+        <th class="num">{{ th('boost', 'Boost') }}</th>
+        <th class="num">{{ th('l3', 'L3') }}</th>
+        <th class="num">{{ th('tdp', 'TDP') }}</th>
+        <th>iGPU</th>
+        <th class="num">{{ th('launch', 'Launched') }}</th>
+        <th class="num">{{ th('msrp', 'MSRP') }}</th>
+        <th class="num">{{ th('price', 'Best price') }}</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for p in products %}
+      <tr>
+        <td class="name"><a href="/cpu/{{ p.slug }}">{{ p.full_name }}</a>{{ product_tags(p) }}</td>
+        <td>{{ p.generation or '—' }}</td>
+        <td>{{ p.socket or '—' }}</td>
+        <td class="num">{{ format_cores(p) }}</td>
+        <td class="num">{{ p.threads or '—' }}</td>
+        <td class="num">{{ p.boost_clock_mhz | mhz }}</td>
+        <td class="num">{{ p.l3_cache_mb ~ ' MB' if p.l3_cache_mb else '—' }}</td>
+        <td class="num">{{ p.tdp_w ~ ' W' if p.tdp_w else '—' }}</td>
+        <td class="igpu">{{ p.igpu_model or '—' }}</td>
+        <td class="num">{{ p.launch_date or '—' }}</td>
+        <td class="num">{{ p.msrp_usd_cents | usd }}</td>
+        <td class="num price">{{ p.best_price_cents | czk }}</td>
+      </tr>
+      {% else %}
+      <tr><td colspan="12" class="empty">No processors match those filters.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

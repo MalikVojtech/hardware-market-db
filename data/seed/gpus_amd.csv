@@ -1,0 +1,49 @@
+slug,model,series,generation,launch_date,msrp_usd,gpu_chip,architecture,process_node,shading_units,compute_units,rt_cores,tensor_cores,base_clock_mhz,boost_clock_mhz,vram_gb,vram_type,vram_bus_bits,vram_speed_gbps,tdp_w,recommended_psu_w,power_connectors,pcie_interface,slot_width,discontinued
+amd-radeon-rx-460-2gb,Radeon RX 460 2GB,Radeon RX 400,GCN 4,2016-08-08,109,Polaris 11,GCN 4.0,GlobalFoundries 14nm,896,14,,,1090,1200,2,GDDR5,128,7.0,75,350,None,PCIe 3.0 x8,2,1
+amd-radeon-rx-460,Radeon RX 460 4GB,Radeon RX 400,GCN 4,2016-08-08,139,Polaris 11,GCN 4.0,GlobalFoundries 14nm,896,14,,,1090,1200,4,GDDR5,128,7.0,75,350,None,PCIe 3.0 x8,2,1
+amd-radeon-rx-470,Radeon RX 470 4GB,Radeon RX 400,GCN 4,2016-08-04,179,Polaris 10,GCN 4.0,GlobalFoundries 14nm,2048,32,,,926,1206,4,GDDR5,256,6.6,120,450,1x 6-pin,PCIe 3.0 x16,2,1
+amd-radeon-rx-470-8gb,Radeon RX 470 8GB,Radeon RX 400,GCN 4,2016-08-04,199,Polaris 10,GCN 4.0,GlobalFoundries 14nm,2048,32,,,926,1206,8,GDDR5,256,7.0,120,450,1x 6-pin,PCIe 3.0 x16,2,1
+amd-radeon-rx-480-4gb,Radeon RX 480 4GB,Radeon RX 400,GCN 4,2016-06-29,199,Polaris 10,GCN 4.0,GlobalFoundries 14nm,2304,36,,,1120,1266,4,GDDR5,256,7.0,150,500,1x 6-pin,PCIe 3.0 x16,2,1
+amd-radeon-rx-480,Radeon RX 480 8GB,Radeon RX 400,GCN 4,2016-06-29,239,Polaris 10,GCN 4.0,GlobalFoundries 14nm,2304,36,,,1120,1266,8,GDDR5,256,8.0,150,500,1x 6-pin,PCIe 3.0 x16,2,1
+amd-radeon-rx-550-2gb,Radeon RX 550 2GB,Radeon RX 500,GCN 4,2017-04-20,79,Polaris 12,GCN 4.0,GlobalFoundries 14nm,512,8,,,1100,1183,2,GDDR5,128,7.0,50,300,None,PCIe 3.0 x8,1,1
+amd-radeon-rx-550,Radeon RX 550 4GB,Radeon RX 500,GCN 4,2017-04-20,89,Polaris 12,GCN 4.0,GlobalFoundries 14nm,512,8,,,1100,1183,4,GDDR5,128,7.0,50,300,None,PCIe 3.0 x8,1,1
+amd-radeon-rx-560-2gb,Radeon RX 560 2GB,Radeon RX 500,GCN 4,2017-04-20,99,Polaris 21,GCN 4.0,GlobalFoundries 14nm,1024,16,,,1175,1275,2,GDDR5,128,7.0,80,350,1x 6-pin,PCIe 3.0 x8,2,1
+amd-radeon-rx-560,Radeon RX 560 4GB,Radeon RX 500,GCN 4,2017-04-20,109,Polaris 21,GCN 4.0,GlobalFoundries 14nm,1024,16,,,1175,1275,4,GDDR5,128,7.0,80,350,1x 6-pin,PCIe 3.0 x8,2,1
+amd-radeon-rx-570,Radeon RX 570 4GB,Radeon RX 500,GCN 4,2017-04-18,169,Polaris 20,GCN 4.0,GlobalFoundries 14nm,2048,32,,,1168,1244,4,GDDR5,256,7.0,150,450,1x 8-pin,PCIe 3.0 x16,2,1
+amd-radeon-rx-570-8gb,Radeon RX 570 8GB,Radeon RX 500,GCN 4,2017-04-18,199,Polaris 20,GCN 4.0,GlobalFoundries 14nm,2048,32,,,1168,1244,8,GDDR5,256,7.0,150,450,1x 8-pin,PCIe 3.0 x16,2,1
+amd-radeon-rx-580-4gb,Radeon RX 580 4GB,Radeon RX 500,GCN 4,2017-04-18,199,Polaris 20,GCN 4.0,GlobalFoundries 14nm,2304,36,,,1257,1340,4,GDDR5,256,7.0,185,500,1x 8-pin,PCIe 3.0 x16,2,1
+amd-radeon-rx-580,Radeon RX 580 8GB,Radeon RX 500,GCN 4,2017-04-18,229,Polaris 20,GCN 4.0,GlobalFoundries 14nm,2304,36,,,1257,1340,8,GDDR5,256,8.0,185,500,1x 8-pin,PCIe 3.0 x16,2,1
+amd-radeon-rx-590,Radeon RX 590,Radeon RX 500,GCN 4,2018-11-15,279,Polaris 30,GCN 4.0,GlobalFoundries 12nm,2304,36,,,1469,1545,8,GDDR5,256,8.0,175,500,1x 8-pin + 1x 6-pin,PCIe 3.0 x16,2,1
+amd-radeon-rx-vega-56,Radeon RX Vega 56,Radeon Vega,GCN 5,2017-08-14,399,Vega 10,GCN 5.0,GlobalFoundries 14nm,3584,56,,,1156,1471,8,HBM2,2048,1.6,210,650,2x 8-pin,PCIe 3.0 x16,2,1
+amd-radeon-rx-vega-64,Radeon RX Vega 64,Radeon Vega,GCN 5,2017-08-14,499,Vega 10,GCN 5.0,GlobalFoundries 14nm,4096,64,,,1247,1546,8,HBM2,2048,1.89,295,750,2x 8-pin,PCIe 3.0 x16,2,1
+amd-radeon-vii,Radeon VII,Radeon Vega,GCN 5,2019-02-07,699,Vega 20,GCN 5.0,TSMC 7nm,3840,60,,,1400,1750,16,HBM2,4096,2.0,300,750,2x 8-pin,PCIe 3.0 x16,2,1
+amd-radeon-rx-5500-xt-4gb,Radeon RX 5500 XT 4GB,Radeon RX 5000,RDNA,2019-12-12,169,Navi 14,RDNA,TSMC 7nm,1408,22,,,1607,1845,4,GDDR6,128,14.0,130,450,1x 8-pin,PCIe 4.0 x8,2,1
+amd-radeon-rx-5500-xt,Radeon RX 5500 XT 8GB,Radeon RX 5000,RDNA,2019-12-12,199,Navi 14,RDNA,TSMC 7nm,1408,22,,,1607,1845,8,GDDR6,128,14.0,130,450,1x 8-pin,PCIe 4.0 x8,2,1
+amd-radeon-rx-5600-xt,Radeon RX 5600 XT,Radeon RX 5000,RDNA,2020-01-21,279,Navi 10,RDNA,TSMC 7nm,2304,36,,,1130,1560,6,GDDR6,192,14.0,150,500,1x 8-pin,PCIe 4.0 x16,2,1
+amd-radeon-rx-5700,Radeon RX 5700,Radeon RX 5000,RDNA,2019-07-07,349,Navi 10,RDNA,TSMC 7nm,2304,36,,,1465,1725,8,GDDR6,256,14.0,180,550,1x 6-pin + 1x 8-pin,PCIe 4.0 x16,2,1
+amd-radeon-rx-5700-xt,Radeon RX 5700 XT,Radeon RX 5000,RDNA,2019-07-07,399,Navi 10,RDNA,TSMC 7nm,2560,40,,,1605,1905,8,GDDR6,256,14.0,225,600,1x 6-pin + 1x 8-pin,PCIe 4.0 x16,2,1
+amd-radeon-rx-6400,Radeon RX 6400,Radeon RX 6000,RDNA 2,2022-04-20,159,Navi 24,RDNA 2,TSMC 6nm,768,12,12,,1923,2321,4,GDDR6,64,16.0,53,350,None,PCIe 4.0 x4,1,0
+amd-radeon-rx-6500-xt,Radeon RX 6500 XT,Radeon RX 6000,RDNA 2,2022-01-19,199,Navi 24,RDNA 2,TSMC 6nm,1024,16,16,,2310,2815,4,GDDR6,64,18.0,107,400,1x 6-pin,PCIe 4.0 x4,2,0
+amd-radeon-rx-6600,Radeon RX 6600,Radeon RX 6000,RDNA 2,2021-10-13,329,Navi 23,RDNA 2,TSMC 7nm,1792,28,28,,1626,2491,8,GDDR6,128,14.0,132,450,1x 8-pin,PCIe 4.0 x8,2,0
+amd-radeon-rx-6600-xt,Radeon RX 6600 XT,Radeon RX 6000,RDNA 2,2021-08-11,379,Navi 23,RDNA 2,TSMC 7nm,2048,32,32,,1968,2589,8,GDDR6,128,16.0,160,500,1x 8-pin,PCIe 4.0 x8,2,0
+amd-radeon-rx-6650-xt,Radeon RX 6650 XT,Radeon RX 6000,RDNA 2,2022-05-10,399,Navi 23,RDNA 2,TSMC 7nm,2048,32,32,,2055,2635,8,GDDR6,128,17.5,180,500,1x 8-pin,PCIe 4.0 x8,2,0
+amd-radeon-rx-6700,Radeon RX 6700 10GB,Radeon RX 6000,RDNA 2,2021-08-19,,Navi 22,RDNA 2,TSMC 7nm,2304,36,36,,2174,2450,10,GDDR6,160,16.0,175,550,1x 8-pin,PCIe 4.0 x16,2,0
+amd-radeon-rx-6700-xt,Radeon RX 6700 XT,Radeon RX 6000,RDNA 2,2021-03-18,479,Navi 22,RDNA 2,TSMC 7nm,2560,40,40,,2321,2581,12,GDDR6,192,16.0,230,650,1x 6-pin + 1x 8-pin,PCIe 4.0 x16,2,0
+amd-radeon-rx-6750-xt,Radeon RX 6750 XT,Radeon RX 6000,RDNA 2,2022-05-10,549,Navi 22,RDNA 2,TSMC 7nm,2560,40,40,,2150,2600,12,GDDR6,192,18.0,250,650,1x 6-pin + 1x 8-pin,PCIe 4.0 x16,2,0
+amd-radeon-rx-6800,Radeon RX 6800,Radeon RX 6000,RDNA 2,2020-11-18,579,Navi 21,RDNA 2,TSMC 7nm,3840,60,60,,1700,2105,16,GDDR6,256,16.0,250,650,2x 8-pin,PCIe 4.0 x16,2,0
+amd-radeon-rx-6800-xt,Radeon RX 6800 XT,Radeon RX 6000,RDNA 2,2020-11-18,649,Navi 21,RDNA 2,TSMC 7nm,4608,72,72,,1825,2250,16,GDDR6,256,16.0,300,750,2x 8-pin,PCIe 4.0 x16,2,0
+amd-radeon-rx-6900-xt,Radeon RX 6900 XT,Radeon RX 6000,RDNA 2,2020-12-08,999,Navi 21,RDNA 2,TSMC 7nm,5120,80,80,,1825,2250,16,GDDR6,256,16.0,300,850,2x 8-pin,PCIe 4.0 x16,2,0
+amd-radeon-rx-6950-xt,Radeon RX 6950 XT,Radeon RX 6000,RDNA 2,2022-05-10,1099,Navi 21,RDNA 2,TSMC 7nm,5120,80,80,,1890,2310,16,GDDR6,256,18.0,335,850,2x 8-pin,PCIe 4.0 x16,2,0
+amd-radeon-rx-7600,Radeon RX 7600,Radeon RX 7000,RDNA 3,2023-05-25,269,Navi 33,RDNA 3,TSMC 6nm,2048,32,32,,1720,2655,8,GDDR6,128,18.0,165,550,1x 8-pin,PCIe 4.0 x8,2,0
+amd-radeon-rx-7600-xt,Radeon RX 7600 XT,Radeon RX 7000,RDNA 3,2024-01-24,329,Navi 33,RDNA 3,TSMC 6nm,2048,32,32,,1980,2755,16,GDDR6,128,18.0,190,600,2x 8-pin,PCIe 4.0 x8,2,0
+amd-radeon-rx-7700-xt,Radeon RX 7700 XT,Radeon RX 7000,RDNA 3,2023-09-06,449,Navi 32,RDNA 3,TSMC 5nm,3456,54,54,,1700,2544,12,GDDR6,192,18.0,245,700,2x 8-pin,PCIe 4.0 x16,2,0
+amd-radeon-rx-7800-xt,Radeon RX 7800 XT,Radeon RX 7000,RDNA 3,2023-09-06,499,Navi 32,RDNA 3,TSMC 5nm,3840,60,60,,1295,2430,16,GDDR6,256,19.5,263,700,2x 8-pin,PCIe 4.0 x16,2,0
+amd-radeon-rx-7900-gre,Radeon RX 7900 GRE,Radeon RX 7000,RDNA 3,2023-07-27,549,Navi 31,RDNA 3,TSMC 5nm,5120,80,80,,1270,2245,16,GDDR6,256,18.0,260,700,2x 8-pin,PCIe 4.0 x16,2,0
+amd-radeon-rx-7900-xt,Radeon RX 7900 XT,Radeon RX 7000,RDNA 3,2022-12-13,899,Navi 31,RDNA 3,TSMC 5nm,5376,84,84,,1500,2400,20,GDDR6,320,20.0,315,750,2x 8-pin,PCIe 4.0 x16,2,0
+amd-radeon-rx-7900-xtx,Radeon RX 7900 XTX,Radeon RX 7000,RDNA 3,2022-12-13,999,Navi 31,RDNA 3,TSMC 5nm,6144,96,96,,1855,2500,24,GDDR6,384,20.0,355,800,2x 8-pin,PCIe 4.0 x16,2,0
+amd-radeon-rx-9060,Radeon RX 9060,Radeon RX 9000,RDNA 4,2025-08-01,249,Navi 44,RDNA 4,TSMC 4nm,1792,28,28,,,2780,8,GDDR6,128,20.0,132,450,1x 8-pin,PCIe 5.0 x8,2,0
+amd-radeon-rx-9060-xt-8gb,Radeon RX 9060 XT 8GB,Radeon RX 9000,RDNA 4,2025-06-05,299,Navi 44,RDNA 4,TSMC 4nm,2048,32,32,,2530,3130,8,GDDR6,128,20.0,150,450,1x 8-pin,PCIe 5.0 x16,2,0
+amd-radeon-rx-9060-xt-16gb,Radeon RX 9060 XT 16GB,Radeon RX 9000,RDNA 4,2025-06-05,349,Navi 44,RDNA 4,TSMC 4nm,2048,32,32,,2530,3130,16,GDDR6,128,20.0,160,500,1x 8-pin,PCIe 5.0 x16,2,0
+amd-radeon-rx-9070-gre,Radeon RX 9070 GRE,Radeon RX 9000,RDNA 4,2025-07-01,,Navi 48,RDNA 4,TSMC 4nm,3072,48,48,,1710,2790,12,GDDR6,192,20.0,220,650,2x 8-pin,PCIe 5.0 x16,2,0
+amd-radeon-rx-9070,Radeon RX 9070,Radeon RX 9000,RDNA 4,2025-03-06,549,Navi 48,RDNA 4,TSMC 4nm,3584,56,56,,1330,2520,16,GDDR6,256,20.0,220,650,2x 8-pin,PCIe 5.0 x16,2,0
+amd-radeon-rx-9070-xt,Radeon RX 9070 XT,Radeon RX 9000,RDNA 4,2025-03-06,599,Navi 48,RDNA 4,TSMC 4nm,4096,64,64,,1660,2970,16,GDDR6,256,20.0,304,750,2x 8-pin,PCIe 5.0 x16,2,0

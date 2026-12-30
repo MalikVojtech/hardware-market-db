@@ -1,0 +1,89 @@
+slug,model,series,generation,launch_date,msrp_usd,socket,codename,architecture,process_node,cores,p_cores,e_cores,threads,base_clock_mhz,boost_clock_mhz,l2_cache_kb,l3_cache_mb,tdp_w,max_turbo_power_w,has_igpu,igpu_model,x3d,unlocked,boxed_cooler,memory_type,memory_channels,max_memory_mhz,pcie_version,pcie_lanes,discontinued
+amd-ryzen-3-1200,Ryzen 3 1200,Ryzen 1000,Zen,2017-07-27,109,AM4,Summit Ridge,Zen,GlobalFoundries 14nm,4,,,4,3100,3400,2048,8,65,88,0,,0,1,1,DDR4,2,2667,3.0,24,1
+amd-ryzen-3-1300x,Ryzen 3 1300X,Ryzen 1000,Zen,2017-07-27,129,AM4,Summit Ridge,Zen,GlobalFoundries 14nm,4,,,4,3500,3700,2048,8,65,88,0,,0,1,1,DDR4,2,2667,3.0,24,1
+amd-ryzen-5-1400,Ryzen 5 1400,Ryzen 1000,Zen,2017-04-11,169,AM4,Summit Ridge,Zen,GlobalFoundries 14nm,4,,,8,3200,3400,2048,8,65,88,0,,0,1,1,DDR4,2,2667,3.0,24,1
+amd-ryzen-5-1500x,Ryzen 5 1500X,Ryzen 1000,Zen,2017-04-11,189,AM4,Summit Ridge,Zen,GlobalFoundries 14nm,4,,,8,3500,3700,2048,16,65,88,0,,0,1,1,DDR4,2,2667,3.0,24,1
+amd-ryzen-5-1600,Ryzen 5 1600,Ryzen 1000,Zen,2017-04-11,219,AM4,Summit Ridge,Zen,GlobalFoundries 14nm,6,,,12,3200,3600,3072,16,65,88,0,,0,1,1,DDR4,2,2667,3.0,24,1
+amd-ryzen-5-1600-af,Ryzen 5 1600 AF,Ryzen 1000,Zen+,2020-01-01,85,AM4,Pinnacle Ridge,Zen+,GlobalFoundries 12nm,6,,,12,3200,3600,3072,16,65,88,0,,0,1,1,DDR4,2,2933,3.0,24,1
+amd-ryzen-5-1600x,Ryzen 5 1600X,Ryzen 1000,Zen,2017-04-11,249,AM4,Summit Ridge,Zen,GlobalFoundries 14nm,6,,,12,3600,4000,3072,16,95,128,0,,0,1,0,DDR4,2,2667,3.0,24,1
+amd-ryzen-7-1700,Ryzen 7 1700,Ryzen 1000,Zen,2017-03-02,329,AM4,Summit Ridge,Zen,GlobalFoundries 14nm,8,,,16,3000,3700,4096,16,65,88,0,,0,1,1,DDR4,2,2667,3.0,24,1
+amd-ryzen-7-1700x,Ryzen 7 1700X,Ryzen 1000,Zen,2017-03-02,399,AM4,Summit Ridge,Zen,GlobalFoundries 14nm,8,,,16,3400,3800,4096,16,95,128,0,,0,1,0,DDR4,2,2667,3.0,24,1
+amd-ryzen-7-1800x,Ryzen 7 1800X,Ryzen 1000,Zen,2017-03-02,499,AM4,Summit Ridge,Zen,GlobalFoundries 14nm,8,,,16,3600,4000,4096,16,95,128,0,,0,1,0,DDR4,2,2667,3.0,24,1
+amd-athlon-200ge,Athlon 200GE,Athlon 200,Zen,2018-09-06,55,AM4,Raven Ridge,Zen,GlobalFoundries 14nm,2,,,4,3200,,1024,4,35,47,1,Radeon Vega 3,0,0,1,DDR4,2,2667,3.0,20,1
+amd-athlon-220ge,Athlon 220GE,Athlon 200,Zen,2018-12-21,65,AM4,Raven Ridge,Zen,GlobalFoundries 14nm,2,,,4,3400,,1024,4,35,47,1,Radeon Vega 3,0,0,1,DDR4,2,2667,3.0,20,1
+amd-athlon-240ge,Athlon 240GE,Athlon 200,Zen,2018-12-21,75,AM4,Raven Ridge,Zen,GlobalFoundries 14nm,2,,,4,3500,,1024,4,35,47,1,Radeon Vega 3,0,0,1,DDR4,2,2667,3.0,20,1
+amd-athlon-3000g,Athlon 3000G,Athlon 3000,Zen,2019-11-19,49,AM4,Raven Ridge,Zen,GlobalFoundries 14nm,2,,,4,3500,,1024,4,35,47,1,Radeon Vega 3,0,1,1,DDR4,2,2667,3.0,20,1
+amd-ryzen-3-2200g,Ryzen 3 2200G,Ryzen 2000G,Zen,2018-02-12,99,AM4,Raven Ridge,Zen,GlobalFoundries 14nm,4,,,4,3500,3700,2048,4,65,88,1,Radeon Vega 8,0,1,1,DDR4,2,2933,3.0,20,1
+amd-ryzen-5-2400g,Ryzen 5 2400G,Ryzen 2000G,Zen,2018-02-12,169,AM4,Raven Ridge,Zen,GlobalFoundries 14nm,4,,,8,3600,3900,2048,4,65,88,1,Radeon Vega 11,0,1,1,DDR4,2,2933,3.0,20,1
+amd-ryzen-3-2300x,Ryzen 3 2300X,Ryzen 2000,Zen+,2018-09-10,,AM4,Pinnacle Ridge,Zen+,GlobalFoundries 12nm,4,,,4,3500,4000,2048,8,65,88,0,,0,1,0,DDR4,2,2933,3.0,24,1
+amd-ryzen-5-2500x,Ryzen 5 2500X,Ryzen 2000,Zen+,2018-09-10,,AM4,Pinnacle Ridge,Zen+,GlobalFoundries 12nm,4,,,8,3600,4000,2048,8,65,88,0,,0,1,0,DDR4,2,2933,3.0,24,1
+amd-ryzen-5-2600,Ryzen 5 2600,Ryzen 2000,Zen+,2018-04-19,199,AM4,Pinnacle Ridge,Zen+,GlobalFoundries 12nm,6,,,12,3400,3900,3072,16,65,88,0,,0,1,1,DDR4,2,2933,3.0,24,1
+amd-ryzen-5-2600x,Ryzen 5 2600X,Ryzen 2000,Zen+,2018-04-19,229,AM4,Pinnacle Ridge,Zen+,GlobalFoundries 12nm,6,,,12,3600,4200,3072,16,95,128,0,,0,1,1,DDR4,2,2933,3.0,24,1
+amd-ryzen-7-2700,Ryzen 7 2700,Ryzen 2000,Zen+,2018-04-19,299,AM4,Pinnacle Ridge,Zen+,GlobalFoundries 12nm,8,,,16,3200,4100,4096,16,65,88,0,,0,1,1,DDR4,2,2933,3.0,24,1
+amd-ryzen-7-2700x,Ryzen 7 2700X,Ryzen 2000,Zen+,2018-04-19,329,AM4,Pinnacle Ridge,Zen+,GlobalFoundries 12nm,8,,,16,3700,4300,4096,16,105,142,0,,0,1,1,DDR4,2,2933,3.0,24,1
+amd-ryzen-3-3200g,Ryzen 3 3200G,Ryzen 3000G,Zen+,2019-07-07,99,AM4,Picasso,Zen+,GlobalFoundries 12nm,4,,,4,3600,4000,2048,4,65,88,1,Radeon Vega 8,0,1,1,DDR4,2,2933,3.0,20,1
+amd-ryzen-5-3400g,Ryzen 5 3400G,Ryzen 3000G,Zen+,2019-07-07,149,AM4,Picasso,Zen+,GlobalFoundries 12nm,4,,,8,3700,4200,2048,4,65,88,1,Radeon Vega 11,0,1,1,DDR4,2,2933,3.0,20,1
+amd-ryzen-3-3100,Ryzen 3 3100,Ryzen 3000,Zen 2,2020-04-21,99,AM4,Matisse,Zen 2,TSMC 7nm,4,,,8,3600,3900,2048,16,65,88,0,,0,1,1,DDR4,2,3200,4.0,24,1
+amd-ryzen-3-3300x,Ryzen 3 3300X,Ryzen 3000,Zen 2,2020-05-21,120,AM4,Matisse,Zen 2,TSMC 7nm,4,,,8,3800,4300,2048,16,65,88,0,,0,1,1,DDR4,2,3200,4.0,24,1
+amd-ryzen-5-3500,Ryzen 5 3500,Ryzen 3000,Zen 2,2019-10-01,,AM4,Matisse,Zen 2,TSMC 7nm,6,,,6,3600,4100,3072,16,65,88,0,,0,1,1,DDR4,2,3200,4.0,24,1
+amd-ryzen-5-3500x,Ryzen 5 3500X,Ryzen 3000,Zen 2,2019-10-01,,AM4,Matisse,Zen 2,TSMC 7nm,6,,,6,3600,4100,3072,32,65,88,0,,0,1,1,DDR4,2,3200,4.0,24,1
+amd-ryzen-5-3600,Ryzen 5 3600,Ryzen 3000,Zen 2,2019-07-07,199,AM4,Matisse,Zen 2,TSMC 7nm,6,,,12,3600,4200,3072,32,65,88,0,,0,1,1,DDR4,2,3200,4.0,24,1
+amd-ryzen-5-3600x,Ryzen 5 3600X,Ryzen 3000,Zen 2,2019-07-07,249,AM4,Matisse,Zen 2,TSMC 7nm,6,,,12,3800,4400,3072,32,95,128,0,,0,1,1,DDR4,2,3200,4.0,24,1
+amd-ryzen-5-3600xt,Ryzen 5 3600XT,Ryzen 3000,Zen 2,2020-07-07,249,AM4,Matisse,Zen 2,TSMC 7nm,6,,,12,3800,4500,3072,32,95,128,0,,0,1,1,DDR4,2,3200,4.0,24,1
+amd-ryzen-7-3700x,Ryzen 7 3700X,Ryzen 3000,Zen 2,2019-07-07,329,AM4,Matisse,Zen 2,TSMC 7nm,8,,,16,3600,4400,4096,32,65,88,0,,0,1,1,DDR4,2,3200,4.0,24,1
+amd-ryzen-7-3800x,Ryzen 7 3800X,Ryzen 3000,Zen 2,2019-07-07,399,AM4,Matisse,Zen 2,TSMC 7nm,8,,,16,3900,4500,4096,32,105,142,0,,0,1,1,DDR4,2,3200,4.0,24,1
+amd-ryzen-7-3800xt,Ryzen 7 3800XT,Ryzen 3000,Zen 2,2020-07-07,399,AM4,Matisse,Zen 2,TSMC 7nm,8,,,16,3900,4700,4096,32,105,142,0,,0,1,0,DDR4,2,3200,4.0,24,1
+amd-ryzen-9-3900x,Ryzen 9 3900X,Ryzen 3000,Zen 2,2019-07-07,499,AM4,Matisse,Zen 2,TSMC 7nm,12,,,24,3800,4600,6144,64,105,142,0,,0,1,1,DDR4,2,3200,4.0,24,1
+amd-ryzen-9-3900xt,Ryzen 9 3900XT,Ryzen 3000,Zen 2,2020-07-07,499,AM4,Matisse,Zen 2,TSMC 7nm,12,,,24,3800,4700,6144,64,105,142,0,,0,1,0,DDR4,2,3200,4.0,24,1
+amd-ryzen-9-3950x,Ryzen 9 3950X,Ryzen 3000,Zen 2,2019-11-25,749,AM4,Matisse,Zen 2,TSMC 7nm,16,,,32,3500,4700,8192,64,105,142,0,,0,1,0,DDR4,2,3200,4.0,24,1
+amd-ryzen-3-4100,Ryzen 3 4100,Ryzen 4000,Zen 2,2022-04-04,99,AM4,Renoir,Zen 2,TSMC 7nm,4,,,8,3800,4000,2048,4,65,88,0,,0,1,1,DDR4,2,3200,3.0,20,1
+amd-ryzen-5-4500,Ryzen 5 4500,Ryzen 4000,Zen 2,2022-04-04,129,AM4,Renoir,Zen 2,TSMC 7nm,6,,,12,3600,4100,3072,8,65,88,0,,0,1,1,DDR4,2,3200,3.0,20,1
+amd-ryzen-3-4300g,Ryzen 3 4300G,Ryzen 4000G,Zen 2,2020-07-21,,AM4,Renoir,Zen 2,TSMC 7nm,4,,,8,3800,4000,2048,4,65,88,1,Radeon Vega 6,0,1,1,DDR4,2,3200,3.0,20,1
+amd-ryzen-5-4600g,Ryzen 5 4600G,Ryzen 4000G,Zen 2,2021-08-05,154,AM4,Renoir,Zen 2,TSMC 7nm,6,,,12,3700,4200,3072,8,65,88,1,Radeon Vega 7,0,1,1,DDR4,2,3200,3.0,20,1
+amd-ryzen-7-4700g,Ryzen 7 4700G,Ryzen 4000G,Zen 2,2020-07-21,,AM4,Renoir,Zen 2,TSMC 7nm,8,,,16,3600,4400,4096,8,65,88,1,Radeon Vega 8,0,1,1,DDR4,2,3200,3.0,20,1
+amd-ryzen-5-5500,Ryzen 5 5500,Ryzen 5000,Zen 3,2022-04-04,159,AM4,Cezanne,Zen 3,TSMC 7nm,6,,,12,3600,4200,3072,16,65,88,0,,0,1,1,DDR4,2,3200,3.0,20,0
+amd-ryzen-5-5600,Ryzen 5 5600,Ryzen 5000,Zen 3,2022-04-04,199,AM4,Vermeer,Zen 3,TSMC 7nm,6,,,12,3500,4400,3072,32,65,88,0,,0,1,1,DDR4,2,3200,4.0,24,0
+amd-ryzen-5-5600x,Ryzen 5 5600X,Ryzen 5000,Zen 3,2020-11-05,299,AM4,Vermeer,Zen 3,TSMC 7nm,6,,,12,3700,4600,3072,32,65,88,0,,0,1,1,DDR4,2,3200,4.0,24,0
+amd-ryzen-5-5600x3d,Ryzen 5 5600X3D,Ryzen 5000,Zen 3,2023-07-07,229,AM4,Vermeer,Zen 3,TSMC 7nm,6,,,12,3300,4400,3072,96,105,142,0,,1,1,1,DDR4,2,3200,4.0,24,1
+amd-ryzen-7-5700,Ryzen 7 5700,Ryzen 5000,Zen 3,2023-09-01,175,AM4,Cezanne,Zen 3,TSMC 7nm,8,,,16,3700,4600,4096,16,65,88,0,,0,1,1,DDR4,2,3200,3.0,20,0
+amd-ryzen-7-5700x,Ryzen 7 5700X,Ryzen 5000,Zen 3,2022-04-04,299,AM4,Vermeer,Zen 3,TSMC 7nm,8,,,16,3400,4600,4096,32,65,88,0,,0,1,0,DDR4,2,3200,4.0,24,0
+amd-ryzen-7-5700x3d,Ryzen 7 5700X3D,Ryzen 5000,Zen 3,2024-01-31,249,AM4,Vermeer,Zen 3,TSMC 7nm,8,,,16,3000,4100,4096,96,105,142,0,,1,1,0,DDR4,2,3200,4.0,24,0
+amd-ryzen-7-5800,Ryzen 7 5800,Ryzen 5000,Zen 3,2021-01-12,,AM4,Vermeer,Zen 3,TSMC 7nm,8,,,16,3400,4600,4096,32,65,88,0,,0,1,1,DDR4,2,3200,4.0,24,1
+amd-ryzen-7-5800x,Ryzen 7 5800X,Ryzen 5000,Zen 3,2020-11-05,449,AM4,Vermeer,Zen 3,TSMC 7nm,8,,,16,3800,4700,4096,32,105,142,0,,0,1,0,DDR4,2,3200,4.0,24,0
+amd-ryzen-7-5800x3d,Ryzen 7 5800X3D,Ryzen 5000,Zen 3,2022-04-20,449,AM4,Vermeer,Zen 3,TSMC 7nm,8,,,16,3400,4500,4096,96,105,142,0,,1,0,0,DDR4,2,3200,4.0,24,0
+amd-ryzen-7-5800xt,Ryzen 7 5800XT,Ryzen 5000,Zen 3,2024-08-08,249,AM4,Vermeer,Zen 3,TSMC 7nm,8,,,16,3800,4800,4096,32,105,142,0,,0,1,1,DDR4,2,3200,4.0,24,0
+amd-ryzen-9-5900x,Ryzen 9 5900X,Ryzen 5000,Zen 3,2020-11-05,549,AM4,Vermeer,Zen 3,TSMC 7nm,12,,,24,3700,4800,6144,64,105,142,0,,0,1,0,DDR4,2,3200,4.0,24,0
+amd-ryzen-9-5900xt,Ryzen 9 5900XT,Ryzen 5000,Zen 3,2024-08-08,359,AM4,Vermeer,Zen 3,TSMC 7nm,16,,,32,3300,4800,8192,64,105,142,0,,0,1,0,DDR4,2,3200,4.0,24,0
+amd-ryzen-9-5950x,Ryzen 9 5950X,Ryzen 5000,Zen 3,2020-11-05,799,AM4,Vermeer,Zen 3,TSMC 7nm,16,,,32,3400,4900,8192,64,105,142,0,,0,1,0,DDR4,2,3200,4.0,24,0
+amd-ryzen-3-5300g,Ryzen 3 5300G,Ryzen 5000G,Zen 3,2021-08-05,,AM4,Cezanne,Zen 3,TSMC 7nm,4,,,8,4000,4200,2048,8,65,88,1,Radeon Vega 6,0,1,1,DDR4,2,3200,3.0,20,1
+amd-ryzen-5-5500gt,Ryzen 5 5500GT,Ryzen 5000G,Zen 3,2024-01-31,125,AM4,Cezanne,Zen 3,TSMC 7nm,6,,,12,3600,4400,3072,16,65,88,1,Radeon Vega 7,0,1,1,DDR4,2,3200,3.0,20,0
+amd-ryzen-5-5600g,Ryzen 5 5600G,Ryzen 5000G,Zen 3,2021-08-05,259,AM4,Cezanne,Zen 3,TSMC 7nm,6,,,12,3900,4400,3072,16,65,88,1,Radeon Vega 7,0,1,1,DDR4,2,3200,3.0,20,0
+amd-ryzen-5-5600gt,Ryzen 5 5600GT,Ryzen 5000G,Zen 3,2024-01-31,140,AM4,Cezanne,Zen 3,TSMC 7nm,6,,,12,3600,4600,3072,16,65,88,1,Radeon Vega 7,0,1,1,DDR4,2,3200,3.0,20,0
+amd-ryzen-7-5700g,Ryzen 7 5700G,Ryzen 5000G,Zen 3,2021-08-05,359,AM4,Cezanne,Zen 3,TSMC 7nm,8,,,16,3800,4600,4096,16,65,88,1,Radeon Vega 8,0,1,1,DDR4,2,3200,3.0,20,0
+amd-ryzen-5-7500f,Ryzen 5 7500F,Ryzen 7000,Zen 4,2023-07-22,179,AM5,Raphael,Zen 4,TSMC 5nm,6,,,12,3700,5000,6144,32,65,88,0,,0,1,1,DDR5,2,5200,5.0,28,0
+amd-ryzen-5-7600,Ryzen 5 7600,Ryzen 7000,Zen 4,2023-01-10,229,AM5,Raphael,Zen 4,TSMC 5nm,6,,,12,3800,5100,6144,32,65,88,1,Radeon Graphics,0,1,1,DDR5,2,5200,5.0,28,0
+amd-ryzen-5-7600x,Ryzen 5 7600X,Ryzen 7000,Zen 4,2022-09-27,299,AM5,Raphael,Zen 4,TSMC 5nm,6,,,12,4700,5300,6144,32,105,142,1,Radeon Graphics,0,1,0,DDR5,2,5200,5.0,28,0
+amd-ryzen-5-7600x3d,Ryzen 5 7600X3D,Ryzen 7000,Zen 4,2024-08-22,299,AM5,Raphael,Zen 4,TSMC 5nm,6,,,12,4100,4700,6144,96,65,88,1,Radeon Graphics,1,1,0,DDR5,2,5200,5.0,28,0
+amd-ryzen-7-7700,Ryzen 7 7700,Ryzen 7000,Zen 4,2023-01-10,329,AM5,Raphael,Zen 4,TSMC 5nm,8,,,16,3800,5300,8192,32,65,88,1,Radeon Graphics,0,1,1,DDR5,2,5200,5.0,28,0
+amd-ryzen-7-7700x,Ryzen 7 7700X,Ryzen 7000,Zen 4,2022-09-27,399,AM5,Raphael,Zen 4,TSMC 5nm,8,,,16,4500,5400,8192,32,105,142,1,Radeon Graphics,0,1,0,DDR5,2,5200,5.0,28,0
+amd-ryzen-7-7800x3d,Ryzen 7 7800X3D,Ryzen 7000,Zen 4,2023-04-06,449,AM5,Raphael,Zen 4,TSMC 5nm,8,,,16,4200,5000,8192,96,120,162,1,Radeon Graphics,1,1,0,DDR5,2,5200,5.0,28,0
+amd-ryzen-9-7900,Ryzen 9 7900,Ryzen 7000,Zen 4,2023-01-10,429,AM5,Raphael,Zen 4,TSMC 5nm,12,,,24,3700,5400,12288,64,65,88,1,Radeon Graphics,0,1,1,DDR5,2,5200,5.0,28,0
+amd-ryzen-9-7900x,Ryzen 9 7900X,Ryzen 7000,Zen 4,2022-09-27,549,AM5,Raphael,Zen 4,TSMC 5nm,12,,,24,4700,5600,12288,64,170,230,1,Radeon Graphics,0,1,0,DDR5,2,5200,5.0,28,0
+amd-ryzen-9-7900x3d,Ryzen 9 7900X3D,Ryzen 7000,Zen 4,2023-02-28,599,AM5,Raphael,Zen 4,TSMC 5nm,12,,,24,4400,5600,12288,128,120,162,1,Radeon Graphics,1,1,0,DDR5,2,5200,5.0,28,0
+amd-ryzen-9-7950x,Ryzen 9 7950X,Ryzen 7000,Zen 4,2022-09-27,699,AM5,Raphael,Zen 4,TSMC 5nm,16,,,32,4500,5700,16384,64,170,230,1,Radeon Graphics,0,1,0,DDR5,2,5200,5.0,28,0
+amd-ryzen-9-7950x3d,Ryzen 9 7950X3D,Ryzen 7000,Zen 4,2023-02-28,699,AM5,Raphael,Zen 4,TSMC 5nm,16,,,32,4200,5700,16384,128,120,162,1,Radeon Graphics,1,1,0,DDR5,2,5200,5.0,28,0
+amd-ryzen-3-8300g,Ryzen 3 8300G,Ryzen 8000G,Zen 4,2024-01-31,,AM5,Phoenix,Zen 4,TSMC 4nm,4,,,8,3400,4900,4096,8,65,88,1,Radeon 740M,0,1,1,DDR5,2,5200,4.0,20,0
+amd-ryzen-5-8400f,Ryzen 5 8400F,Ryzen 8000F,Zen 4,2024-04-01,,AM5,Phoenix,Zen 4,TSMC 4nm,6,,,12,4200,4900,6144,16,65,88,0,,0,1,1,DDR5,2,5200,4.0,20,0
+amd-ryzen-5-8500g,Ryzen 5 8500G,Ryzen 8000G,Zen 4,2024-01-31,179,AM5,Phoenix,Zen 4,TSMC 4nm,6,,,12,3500,5000,6144,16,65,88,1,Radeon 740M,0,1,1,DDR5,2,5200,4.0,20,0
+amd-ryzen-5-8600g,Ryzen 5 8600G,Ryzen 8000G,Zen 4,2024-01-31,229,AM5,Phoenix,Zen 4,TSMC 4nm,6,,,12,4300,5000,6144,16,65,88,1,Radeon 760M,0,1,1,DDR5,2,5200,4.0,20,0
+amd-ryzen-7-8700f,Ryzen 7 8700F,Ryzen 8000F,Zen 4,2024-04-01,269,AM5,Phoenix,Zen 4,TSMC 4nm,8,,,16,4100,5000,8192,16,65,88,0,,0,1,1,DDR5,2,5200,4.0,20,0
+amd-ryzen-7-8700g,Ryzen 7 8700G,Ryzen 8000G,Zen 4,2024-01-31,329,AM5,Phoenix,Zen 4,TSMC 4nm,8,,,16,4200,5100,8192,16,65,88,1,Radeon 780M,0,1,1,DDR5,2,5200,4.0,20,0
+amd-ryzen-5-9600,Ryzen 5 9600,Ryzen 9000,Zen 5,2025-01-06,,AM5,Granite Ridge,Zen 5,TSMC 4nm,6,,,12,3800,5200,6144,32,65,88,1,Radeon Graphics,0,1,1,DDR5,2,5600,5.0,28,0
+amd-ryzen-5-9600x,Ryzen 5 9600X,Ryzen 9000,Zen 5,2024-08-08,279,AM5,Granite Ridge,Zen 5,TSMC 4nm,6,,,12,3900,5400,6144,32,65,88,1,Radeon Graphics,0,1,0,DDR5,2,5600,5.0,28,0
+amd-ryzen-5-9600x3d,Ryzen 5 9600X3D,Ryzen 9000,Zen 5,,,AM5,Granite Ridge,Zen 5,TSMC 4nm,6,,,12,3900,5400,6144,96,99,133,1,Radeon Graphics,1,1,0,DDR5,2,5600,5.0,28,0
+amd-ryzen-7-9700x,Ryzen 7 9700X,Ryzen 9000,Zen 5,2024-08-08,359,AM5,Granite Ridge,Zen 5,TSMC 4nm,8,,,16,3800,5500,8192,32,65,88,1,Radeon Graphics,0,1,0,DDR5,2,5600,5.0,28,0
+amd-ryzen-7-9800x3d,Ryzen 7 9800X3D,Ryzen 9000,Zen 5,2024-11-07,479,AM5,Granite Ridge,Zen 5,TSMC 4nm,8,,,16,4700,5200,8192,96,120,162,1,Radeon Graphics,1,1,0,DDR5,2,5600,5.0,28,0
+amd-ryzen-9-9900x,Ryzen 9 9900X,Ryzen 9000,Zen 5,2024-08-08,499,AM5,Granite Ridge,Zen 5,TSMC 4nm,12,,,24,4400,5600,12288,64,120,162,1,Radeon Graphics,0,1,0,DDR5,2,5600,5.0,28,0
+amd-ryzen-9-9900x3d,Ryzen 9 9900X3D,Ryzen 9000,Zen 5,2025-03-12,599,AM5,Granite Ridge,Zen 5,TSMC 4nm,12,,,24,4400,5500,12288,128,120,162,1,Radeon Graphics,1,1,0,DDR5,2,5600,5.0,28,0
+amd-ryzen-9-9950x,Ryzen 9 9950X,Ryzen 9000,Zen 5,2024-08-15,649,AM5,Granite Ridge,Zen 5,TSMC 4nm,16,,,32,4300,5700,16384,64,170,230,1,Radeon Graphics,0,1,0,DDR5,2,5600,5.0,28,0
+amd-ryzen-9-9950x3d,Ryzen 9 9950X3D,Ryzen 9000,Zen 5,2025-03-12,699,AM5,Granite Ridge,Zen 5,TSMC 4nm,16,,,32,4300,5700,16384,128,170,230,1,Radeon Graphics,1,1,0,DDR5,2,5600,5.0,28,0

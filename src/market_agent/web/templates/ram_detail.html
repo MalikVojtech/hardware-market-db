@@ -1,0 +1,129 @@
+{% extends "base.html" %}
+{% block title %}{{ p.full_name }} — Market Agent{% endblock %}
+
+{% macro spec(label, value) %}
+  {% if value %}<div class="spec"><dt>{{ label }}</dt><dd>{{ value }}</dd></div>{% endif %}
+{% endmacro %}
+
+{% block content %}
+<a class="back" href="/ram">&larr; Back to memory</a>
+
+<div class="detail-head">
+  <h1>{{ p.full_name }}</h1>
+  <div class="badges">
+    {% if p.rgb %}<span class="tag rgb">RGB</span>{% endif %}
+    {% if p.ecc %}<span class="tag">ECC</span>{% endif %}
+    {% if p.discontinued %}<span class="tag eol">Discontinued</span>{% endif %}
+  </div>
+  <p class="subtitle">
+    {{ p.manufacturer_name }} · {{ p.series or '—' }} ·
+    {{ p.memory_type }}-{{ p.speed_mts }} CL{{ p.cas_latency }} ·
+    {{ p.kit_capacity_gb }} GB kit
+  </p>
+</div>
+
+{% if not p.spec_verified %}
+<div class="notice small">
+  Specifications are seeded from general knowledge and have not yet been checked
+  against the vendor's own pages. Treat exact sub-timings and heights as provisional.
+</div>
+{% endif %}
+
+<section class="panel">
+  <h2>Price</h2>
+  {% if offers %}
+  <table class="offers">
+    <thead><tr><th>Retailer</th><th>Condition</th><th>Availability</th><th class="num">Price</th><th>Checked</th></tr></thead>
+    <tbody>
+      {% for o in offers %}
+      <tr>
+        <td><a href="{{ o.url }}" rel="noopener" target="_blank">{{ o.retailer_name }}</a></td>
+        <td>{{ o.condition }}</td>
+        <td>{{ o.availability or 'unknown' }}</td>
+        <td class="num price">{{ o.price_cents | czk }}</td>
+        <td>{{ o.scraped_at }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <p class="empty-panel">
+    No offers recorded. Price scraping is not enabled yet — this panel and the
+    history below populate automatically once retailer adapters run. Unlike a
+    graphics card, a memory kit is sold exactly as catalogued here, so a matched
+    listing maps straight onto this row.
+  </p>
+  {% endif %}
+
+  {% if history %}
+  <h3>History (last 180 days, daily low)</h3>
+  <table class="offers">
+    <thead><tr><th>Day</th><th class="num">Cheapest</th></tr></thead>
+    <tbody>
+      {% for h in history %}
+      <tr><td>{{ h.day }}</td><td class="num price">{{ h.price_cents | czk }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% endif %}
+</section>
+
+<section class="panel">
+  <h2>Specifications</h2>
+  <dl class="specs">
+    {{ spec('Type', p.memory_type) }}
+    {{ spec('Form factor', p.form_factor) }}
+    {{ spec('Kit capacity', (p.kit_capacity_gb ~ ' GB') if p.kit_capacity_gb else None) }}
+    {{ spec('Modules', (p.module_count ~ ' x ' ~ p.module_capacity_gb ~ ' GB') if p.module_count else None) }}
+    {{ spec('Speed', (p.speed_mts ~ ' MT/s') if p.speed_mts else None) }}
+    {{ spec('CAS latency', ('CL' ~ p.cas_latency) if p.cas_latency else None) }}
+    {{ spec('Timings', p.timings) }}
+    {{ spec('True latency', (p.latency_ns ~ ' ns') if p.latency_ns else None) }}
+    {{ spec('Bandwidth per channel', (p.bandwidth_gb_s ~ ' GB/s') if p.bandwidth_gb_s else None) }}
+    {{ spec('Voltage', (p.voltage_v ~ ' V') if p.voltage_v else None) }}
+    {{ spec('Rated profile', p.overclock_profile) }}
+    {{ spec('Rank per module', p.rank_per_module) }}
+    {{ spec('ECC', 'Yes' if p.ecc else None) }}
+    {{ spec('Heat spreader', 'Yes' if p.heat_spreader else 'No') }}
+    {{ spec('RGB lighting', 'Yes' if p.rgb else 'No') }}
+    {{ spec('Height', (p.height_mm ~ ' mm') if p.height_mm else None) }}
+    {{ spec('Colour', p.color) }}
+  </dl>
+  <p class="hint">
+    {% if p.overclock_profile == 'JEDEC' %}
+      No overclock profile — this kit runs at its rated speed on any board with
+      no BIOS work.
+    {% elif p.overclock_profile == 'EXPO' %}
+      EXPO is AMD's profile. On an Intel board this kit falls back to its JEDEC
+      speed unless the timings are entered by hand.
+    {% elif p.overclock_profile and p.overclock_profile.startswith('XMP') and 'EXPO' not in p.overclock_profile %}
+      XMP is Intel's profile. Most AM5 boards can read it, but AMD's own EXPO
+      kits are the safer buy for a Ryzen build.
+    {% else %}
+      Carries both profiles, so it reaches its rated speed on Intel and AMD boards alike.
+    {% endif %}
+    Height matters for clearance under a tower cooler — 44 mm and up frequently fouls one.
+  </p>
+</section>
+
+<section class="panel">
+  <h2>Matching data</h2>
+  <p class="hint">Used to link scraped retailer listings back to this product.</p>
+
+  <h3>Aliases <span class="count">{{ aliases|length }}</span></h3>
+  <ul class="chips">
+    {% for a in aliases %}<li class="chip" title="source: {{ a.source }}">{{ a.alias }}</li>{% endfor %}
+  </ul>
+
+  <h3>Identifiers <span class="count">{{ identifiers|length }}</span></h3>
+  {% if identifiers %}
+  <ul class="chips">
+    {% for i in identifiers %}<li class="chip">{{ i.id_type }}: {{ i.value }}</li>{% endfor %}
+  </ul>
+  {% else %}
+  <p class="empty-panel">No EAN/MPN codes recorded yet. These are typically captured during the first scrape.</p>
+  {% endif %}
+</section>
+
+<p class="api-link"><a href="/api/products/{{ p.slug }}">View as JSON &rarr;</a></p>
+{% endblock %}

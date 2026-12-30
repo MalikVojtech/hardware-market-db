@@ -1,0 +1,9 @@
+slug,model,series,generation,launch_date,msrp_usd,gpu_chip,architecture,process_node,shading_units,compute_units,rt_cores,tensor_cores,base_clock_mhz,boost_clock_mhz,vram_gb,vram_type,vram_bus_bits,vram_speed_gbps,tdp_w,recommended_psu_w,power_connectors,pcie_interface,slot_width,discontinued
+intel-arc-a310,Arc A310,Arc A-Series,Alchemist,2022-10-01,109,ACM-G11,Xe-HPG Alchemist,TSMC 6nm,768,6,6,96,,2000,4,GDDR6,64,15.5,75,300,None,PCIe 4.0 x8,1,0
+intel-arc-a380,Arc A380,Arc A-Series,Alchemist,2022-06-14,139,ACM-G11,Xe-HPG Alchemist,TSMC 6nm,1024,8,8,128,2000,2450,6,GDDR6,96,15.5,75,350,1x 6-pin,PCIe 4.0 x8,2,0
+intel-arc-a580,Arc A580,Arc A-Series,Alchemist,2023-10-10,179,ACM-G10,Xe-HPG Alchemist,TSMC 6nm,3072,24,24,384,1700,2000,8,GDDR6,256,16.0,175,600,1x 8-pin + 1x 6-pin,PCIe 4.0 x16,2,0
+intel-arc-a750,Arc A750,Arc A-Series,Alchemist,2022-10-12,289,ACM-G10,Xe-HPG Alchemist,TSMC 6nm,3584,28,28,448,2050,2400,8,GDDR6,256,16.0,225,650,1x 8-pin + 1x 6-pin,PCIe 4.0 x16,2,0
+intel-arc-a770-8gb,Arc A770 8GB,Arc A-Series,Alchemist,2022-10-12,329,ACM-G10,Xe-HPG Alchemist,TSMC 6nm,4096,32,32,512,2100,2400,8,GDDR6,256,16.0,225,650,1x 8-pin + 1x 6-pin,PCIe 4.0 x16,2,0
+intel-arc-a770-16gb,Arc A770 16GB,Arc A-Series,Alchemist,2022-10-12,349,ACM-G10,Xe-HPG Alchemist,TSMC 6nm,4096,32,32,512,2100,2400,16,GDDR6,256,17.5,225,650,1x 8-pin + 1x 6-pin,PCIe 4.0 x16,2,0
+intel-arc-b570,Arc B570,Arc B-Series,Battlemage,2025-01-16,219,BMG-G21,Xe2 Battlemage,TSMC 5nm,2304,18,18,144,,2500,10,GDDR6,160,19.0,150,600,1x 8-pin,PCIe 4.0 x8,2,0
+intel-arc-b580,Arc B580,Arc B-Series,Battlemage,2024-12-13,249,BMG-G21,Xe2 Battlemage,TSMC 5nm,2560,20,20,160,,2670,12,GDDR6,192,19.0,190,600,1x 8-pin,PCIe 4.0 x8,2,0
